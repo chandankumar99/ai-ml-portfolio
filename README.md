@@ -1,2 +1,81 @@
-# ai-ml-portfolio
-AI/ML Project Work
+# Chandan Kumar · AI/ML portfolio
+
+**Agentic AI, database reliability and predictive modeling**
+
+I design AI systems for database operations at Jio Platforms. Previously, I built production ML solutions at Oracle. These eleven case studies pair my professional experience with small, runnable Python examples using synthetic data.
+
+[All projects](#project-directory) · [Run locally](#run-locally) · [Technical blog](https://mysqlsolutionsarchitect.blogspot.com/)
+
+## Featured work
+
+### [When should an AI agent restart a database?](projects/01-agentic-self-healing/)
+
+A crash alert can be stale. In the MongoDB example, the agent checks the target and current service state before it considers recovery. The demonstration simulates the decision and never changes a live system.
+
+| Evidence | Response |
+| --- | --- |
+| The process is already running | Collect diagnostics and leave the process alone |
+| The target is uncertain or storage checks fail | Escalate to a DBA |
+| The service is stopped and recovery is authorized after checks | Simulate startup and verify the result |
+| The health check fails | Escalate with the failed check recorded |
+
+[Read the decision logic](projects/01-agentic-self-healing/demo.py) · [Inspect the tests](tests/test_guardrails.py)
+
+### [Why alert analytics needs both retrieval and counting](projects/02-rag-alert-intelligence/)
+
+A search for memory pressure should return relevant messages. A count of MongoDB alerts should scan every matching record. This example routes the two questions separately and returns evidence IDs so a DBA can check the answer.
+
+### [Forecasting demand against a seasonal baseline](projects/08-demand-forecasting/)
+
+The local experiment forecasts one month ahead using 120 months of simulated sales. On the final 22 months, mean absolute error was **3.22 units** for the linear model and **12.18 units** for the seasonal baseline. Those figures describe the synthetic run only.
+
+## Project directory
+
+### Jio Platforms · AI for database operations
+
+| Case study | Design question | Python |
+| --- | --- | --- |
+| [Self-healing for databases](projects/01-agentic-self-healing/) | When should an agent leave a service alone? | [Code](projects/01-agentic-self-healing/demo.py) |
+| [Alert search and analytics](projects/02-rag-alert-intelligence/) | When does a question need a count instead of a search? | [Code](projects/02-rag-alert-intelligence/demo.py) |
+| [DBA assistant for five engines](projects/03-agentic-dba-assistant/) | How can one assistant respect different database capabilities? | [Code](projects/03-agentic-dba-assistant/demo.py) |
+| [Database anomaly detection](projects/04-database-anomaly-detection/) | Which combinations of metrics merit an investigation? | [Code](projects/04-database-anomaly-detection/demo.py) |
+| [Incident timeline and RCA](projects/05-ai-assisted-rca/) | What happened before a database went offline? | [Code](projects/05-ai-assisted-rca/demo.py) |
+
+### Oracle · Applied ML and analytics
+
+| Case study | Design question | Python |
+| --- | --- | --- |
+| [Mule account risk detection](projects/06-mule-account-detection/) | Which accounts should a human analyst review first? | [Code](projects/06-mule-account-detection/demo.py) |
+| [Telecom fault prediction](projects/07-network-fault-prediction/) | How many faults can a team catch within an alert budget? | [Code](projects/07-network-fault-prediction/demo.py) |
+| [Automotive demand forecasting](projects/08-demand-forecasting/) | Does a forecast beat last year’s demand? | [Code](projects/08-demand-forecasting/demo.py) |
+| [Customer churn prediction](projects/09-customer-churn-prediction/) | Who is most likely to leave a telecom service? | [Code](projects/09-customer-churn-prediction/demo.py) |
+| [Automated model selection](projects/10-heatwave-automl/) | Which model performs best on unseen examples? | [Code](projects/10-heatwave-automl/demo.py) |
+| [Natural-language analytics](projects/11-heatwave-genai/) | How can users ask questions without submitting SQL? | [Code](projects/11-heatwave-genai/demo.py) |
+
+## Run locally
+
+With Python 3.10 or newer, try the self-healing example first. It uses only the standard library.
+
+```bash
+git clone https://github.com/chandankumar99/ai-ml-portfolio.git
+cd ai-ml-portfolio
+python projects/01-agentic-self-healing/demo.py
+```
+
+For the full collection, install dependencies in a virtual environment.
+
+```bash
+python -m venv .venv
+# Windows PowerShell users can run .venv/Scripts/Activate.ps1
+# On macOS or Linux run the next line
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+python -m unittest discover -s tests -v
+python run_all.py
+```
+
+[Review sample output from all eleven demos](results.txt)
+
+## Scope
+
+The case studies describe professional work at a high level. The examples use synthetic records and local models. Agent examples use deterministic logic and mock tools. No cloud account, model API key or database credentials are required. Production results, client records and internal playbooks are excluded.

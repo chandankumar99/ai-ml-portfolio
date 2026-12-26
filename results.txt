@@ -1,0 +1,239 @@
+
+=== 01-agentic-self-healing ===
+{
+  "alert": "service_crash",
+  "evidence": {
+    "target_verified": true,
+    "service_running": false,
+    "storage_healthy": true,
+    "recovery_authorized": true,
+    "recovery_succeeds": true
+  },
+  "action": "simulate_start",
+  "outcome": "validated_recovery",
+  "post_check": "healthy"
+}
+{
+  "alert": "service_crash",
+  "evidence": {
+    "target_verified": true,
+    "service_running": true,
+    "storage_healthy": true,
+    "recovery_authorized": true,
+    "recovery_succeeds": true
+  },
+  "action": "none",
+  "outcome": "diagnose_only",
+  "reason": "Service already healthy; do not restart"
+}
+{
+  "alert": "service_crash",
+  "evidence": {
+    "target_verified": false,
+    "service_running": null,
+    "storage_healthy": true,
+    "recovery_authorized": true,
+    "recovery_succeeds": true
+  },
+  "action": "none",
+  "outcome": "escalate",
+  "reason": "Target or service state unresolved"
+}
+{
+  "alert": "fatal_error",
+  "evidence": {
+    "target_verified": true,
+    "service_running": true,
+    "storage_healthy": true,
+    "recovery_authorized": true,
+    "recovery_succeeds": true
+  },
+  "action": "none",
+  "outcome": "diagnose_only",
+  "reason": "No restart policy for this alert"
+}
+{
+  "alert": "service_crash",
+  "evidence": {
+    "target_verified": true,
+    "service_running": false,
+    "storage_healthy": true,
+    "recovery_authorized": false,
+    "recovery_succeeds": true
+  },
+  "action": "none",
+  "outcome": "escalate",
+  "reason": "Recovery preconditions or authorization failed"
+}
+{
+  "alert": "service_crash",
+  "evidence": {
+    "target_verified": true,
+    "service_running": false,
+    "storage_healthy": true,
+    "recovery_authorized": true,
+    "recovery_succeeds": false
+  },
+  "action": "simulate_start",
+  "outcome": "escalate",
+  "post_check": "unhealthy"
+}
+
+=== 02-rag-alert-intelligence ===
+How many MongoDB alerts? {
+  "route": "structured",
+  "count": 3,
+  "by_engine": {
+    "mongodb": 3
+  },
+  "evidence": [
+    "A001",
+    "A003",
+    "A006"
+  ]
+}
+MongoDB service memory pressure {
+  "route": "retrieval",
+  "evidence": [
+    {
+      "id": "A001",
+      "message": "MongoDB service stopped after memory pressure"
+    },
+    {
+      "id": "A005",
+      "message": "Redis memory usage high"
+    },
+    {
+      "id": "A003",
+      "message": "MongoDB high connections near limit"
+    }
+  ],
+  "note": "Review retrieved evidence; no LLM generation or unsupported inference."
+}
+satellite navigation {
+  "route": "retrieval",
+  "evidence": [],
+  "note": "No matching evidence."
+}
+
+=== 03-agentic-dba-assistant ===
+{
+  "status": "ok",
+  "tool": "postgresql.health",
+  "evidence": {
+    "status": "up"
+  },
+  "source": "synthetic mock adapter"
+}
+{
+  "status": "ok",
+  "tool": "mongodb.performance",
+  "evidence": {
+    "connections": 38
+  },
+  "source": "synthetic mock adapter"
+}
+{
+  "status": "refused",
+  "reason": "Request is outside the read-only intent allowlist."
+}
+
+=== 04-database-anomaly-detection ===
+Synthetic test — precision: 0.976 recall: 1.0
+
+=== 05-ai-assisted-rca ===
+{
+  "timeline": [
+    [
+      "E1",
+      "2025-01-01T04:59:40+00:00",
+      "host",
+      "memory pressure"
+    ],
+    [
+      "E2",
+      "2025-01-01T04:59:50+00:00",
+      "host",
+      "swap activity elevated"
+    ],
+    [
+      "E3",
+      "2025-01-01T05:00:01+00:00",
+      "mongodb",
+      "service unavailable"
+    ],
+    [
+      "E4",
+      "2025-01-01T05:00:20+00:00",
+      "mongodb",
+      "connection errors"
+    ]
+  ],
+  "candidate": "Memory pressure may have contributed",
+  "supporting_evidence": [
+    "E1",
+    "E2"
+  ],
+  "confidence": "unconfirmed",
+  "next_checks": [
+    "Verify kernel OOM or service exit evidence",
+    "Rule out independent service failure",
+    "Validate exact affected process"
+  ]
+}
+
+=== 06-mule-account-detection ===
+Synthetic test — AP: 0.445 precision: 0.439 recall: 0.439
+Training illustration only; do not use for real financial decisions.
+
+=== 07-network-fault-prediction ===
+Synthetic chronological test — AP: 0.555 recall: 0.543
+
+=== 08-demand-forecasting ===
+linear synthetic holdout MAE: 3.22 RMSE: 4.48
+seasonal naive synthetic holdout MAE: 12.18 RMSE: 13.96
+
+=== 09-customer-churn-prediction ===
+Synthetic test — ROC-AUC: 0.809 average precision: 0.597
+
+=== 10-heatwave-automl ===
+Training CV AP: {'logistic': np.float64(0.659), 'forest': np.float64(0.84)}
+Selected: forest synthetic holdout AP: 0.802
+
+=== 11-heatwave-genai ===
+{
+  "status": "ok",
+  "sql": "SELECT SUM(amount) AS total_sales FROM sales",
+  "columns": [
+    "total_sales"
+  ],
+  "rows": [
+    [
+      460
+    ]
+  ],
+  "source": "synthetic sales"
+}
+{
+  "status": "ok",
+  "sql": "SELECT location, SUM(amount) AS total_sales FROM sales GROUP BY location ORDER BY location",
+  "columns": [
+    "location",
+    "total_sales"
+  ],
+  "rows": [
+    [
+      "North",
+      220
+    ],
+    [
+      "South",
+      240
+    ]
+  ],
+  "source": "synthetic sales"
+}
+{
+  "status": "refused",
+  "reason": "No approved read-only query matches."
+}
