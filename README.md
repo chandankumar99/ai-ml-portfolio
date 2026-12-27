@@ -31,7 +31,7 @@ The local experiment forecasts one month ahead using 120 months of simulated sal
 
 ## Project directory
 
-### Jio Platforms · AI for database operations
+### AI for database operations
 
 | Case study | Design question | Python |
 | --- | --- | --- |
@@ -41,7 +41,7 @@ The local experiment forecasts one month ahead using 120 months of simulated sal
 | [Database anomaly detection](projects/04-database-anomaly-detection/) | Which combinations of metrics merit an investigation? | [Code](projects/04-database-anomaly-detection/demo.py) |
 | [Incident timeline and RCA](projects/05-ai-assisted-rca/) | What happened before a database went offline? | [Code](projects/05-ai-assisted-rca/demo.py) |
 
-### Oracle · Applied ML and analytics
+###Applied ML and analytics
 
 | Case study | Design question | Python |
 | --- | --- | --- |
