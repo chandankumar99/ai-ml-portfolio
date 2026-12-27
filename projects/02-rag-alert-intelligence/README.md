@@ -12,18 +12,32 @@ I customized AnythingLLM so operations teams can upload an Excel workbook contai
 - **Qdrant indexing.** Store embeddings with associated record metadata so a search can return the underlying incident or alert.
 - **Question routing.** Use structured aggregation for counts over the matching records. Use semantic and keyword retrieval for questions about symptoms and similar events.
 
-```mermaid
-flowchart TD
-    A[Excel incidents and alerts] --> B[AnythingLLM ingestion]
-    B --> C[Qdrant vectors and record metadata]
-    D[User question] --> E{Question type}
-    E -->|How many?| F[Filter records and count distinct IDs]
-    E -->|What happened?| G[Hybrid search]
-    C --> F
-    C --> G
-    F --> H[Answer with supporting records]
-    G --> H
-```
+## Reference architecture
+
+[![AnythingLLM incident analytics reference architecture](architecture.svg)](architecture.svg)
+
+## End-to-end workflow
+
+The count path considers every matching incident ID. The search path ranks relevant messages.
+
+[![AnythingLLM incident analytics workflow and decision paths](workflow.svg)](workflow.svg)
+
+<details>
+<summary>Read the workflow as text</summary>
+
+| From | Condition | Next step |
+| --- | --- | --- |
+| Start | — | Read workbook and index records |
+| Read workbook and index records | — | Interpret the question |
+| Interpret the question | — | Count or search? |
+| Count or search? | Count | Filter by type and date |
+| Filter by type and date | — | Count distinct IDs |
+| Count distinct IDs | — | Return evidence and answer |
+| Count or search? | Search | Rank relevant messages |
+| Rank relevant messages | — | Return evidence and answer |
+| Return evidence and answer | — | End |
+
+</details>
 
 ## Why the distinction matters
 

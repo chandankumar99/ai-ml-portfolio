@@ -1,0 +1,119 @@
+<svg width="450pt" height="472pt"
+ viewBox="0.00 0.00 450.00 472.12" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 454.12)">
+<title>Natural-language analytics architecture</title>
+<polygon fill="#f8fafc" stroke="transparent" points="-18,18 -18,-454.12 432,-454.12 432,18 -18,18"/>
+
+<g id="edge1" class="edge">
+<title>n0&#45;&gt;n2</title>
+<path fill="none" stroke="#506783" stroke-width="1.5" d="M107.69,-399.91C118.88,-392.41 132.11,-383.54 143.94,-375.61"/>
+<polygon fill="#506783" stroke="#506783" stroke-width="1.5" points="145.64,-377.59 150.35,-371.32 142.76,-373.29 145.64,-377.59"/>
+</g>
+
+<g id="edge2" class="edge">
+<title>n1&#45;&gt;n2</title>
+<path fill="none" stroke="#506783" stroke-width="1.5" d="M244.31,-399.91C233.12,-392.41 219.89,-383.54 208.06,-375.61"/>
+<polygon fill="#506783" stroke="#506783" stroke-width="1.5" points="209.24,-373.29 201.65,-371.32 206.36,-377.59 209.24,-373.29"/>
+</g>
+
+<g id="edge3" class="edge">
+<title>n2&#45;&gt;n3</title>
+<path fill="none" stroke="#506783" stroke-width="1.5" d="M176,-335.05C176,-326.9 176,-316.98 176,-308"/>
+<polygon fill="#506783" stroke="#506783" stroke-width="1.5" points="178.59,-307.82 176,-300.42 173.41,-307.82 178.59,-307.82"/>
+</g>
+
+<g id="edge4" class="edge">
+<title>n3&#45;&gt;n4</title>
+<path fill="none" stroke="#506783" stroke-width="1.5" d="M212.75,-263.99C222.56,-258.43 232.72,-251.69 241,-244 247.35,-238.1 253.14,-230.85 258.09,-223.64"/>
+<polygon fill="#506783" stroke="#506783" stroke-width="1.5" points="260.51,-224.69 262.41,-217.08 256.18,-221.84 260.51,-224.69"/>
+<text text-anchor="middle" x="280.5" y="-234.4" font-family="DejaVu Sans,Arial,sans-serif" font-size="12.00" fill="#334155">approved</text>
+</g>
+
+<g id="edge8" class="edge">
+<title>n3&#45;&gt;n8</title>
+<path fill="none" stroke="#506783" stroke-width="1.5" d="M166.26,-263.88C163.32,-257.8 160.48,-250.78 159,-244 152.69,-215.1 155.83,-180.94 159.31,-158.44"/>
+<polygon fill="#506783" stroke="#506783" stroke-width="1.5" points="161.89,-158.72 160.54,-151 156.78,-157.88 161.89,-158.72"/>
+<text text-anchor="middle" x="197" y="-234.4" font-family="DejaVu Sans,Arial,sans-serif" font-size="12.00" fill="#334155">unsupported</text>
+</g>
+
+<g id="edge6" class="edge">
+<title>n4&#45;&gt;n6</title>
+<path fill="none" stroke="#506783" stroke-width="1.5" d="M276,-164.88C276,-147.94 276,-125.68 276,-108.81"/>
+<polygon fill="#506783" stroke="#506783" stroke-width="1.5" points="278.59,-108.4 276,-101 273.41,-108.4 278.59,-108.4"/>
+</g>
+
+<g id="edge5" class="edge">
+<title>n5&#45;&gt;n4</title>
+<path fill="none" stroke="#506783" stroke-width="1.5" d="M339.17,-257.78C336.56,-248.85 332.67,-238.9 327,-231 324.88,-228.04 322.47,-225.21 319.87,-222.51"/>
+<polygon fill="#506783" stroke="#506783" stroke-width="1.5" points="321.46,-220.44 314.34,-217.16 317.86,-224.17 321.46,-220.44"/>
+</g>
+
+<g id="edge7" class="edge">
+<title>n6&#45;&gt;n7</title>
+<path fill="none" stroke="#506783" stroke-width="1.5" d="M249.75,-64.95C238,-57.32 224.02,-48.24 211.6,-40.17"/>
+<polygon fill="#506783" stroke="#506783" stroke-width="1.5" points="212.89,-37.92 205.27,-36.06 210.07,-42.27 212.89,-37.92"/>
+</g>
+
+<g id="edge9" class="edge">
+<title>n8&#45;&gt;n7</title>
+<path fill="none" stroke="#506783" stroke-width="1.5" d="M166.28,-114.84C168.79,-95.92 172.85,-65.33 175.71,-43.8"/>
+<polygon fill="#506783" stroke="#506783" stroke-width="1.5" points="178.29,-44 176.7,-36.32 173.16,-43.32 178.29,-44"/>
+</g>
+
+<g id="node1" class="node">
+<title>n0</title>
+<polygon fill="#e2effd" stroke="#3876ad" stroke-width="1.6" points="164,-436.12 0,-436.12 0,-400.12 164,-400.12 164,-436.12"/>
+<text text-anchor="middle" x="82" y="-414.62" font-family="DejaVu Sans,Arial,sans-serif" font-size="15.00" fill="#102f53">Business question</text>
+</g>
+
+<g id="node2" class="node">
+<title>n1</title>
+<polygon fill="#e2effd" stroke="#3876ad" stroke-width="1.6" points="352,-436.12 188,-436.12 188,-400.12 352,-400.12 352,-436.12"/>
+<text text-anchor="middle" x="270" y="-414.62" font-family="DejaVu Sans,Arial,sans-serif" font-size="15.00" fill="#102f53">Approved schema</text>
+</g>
+
+<g id="node3" class="node">
+<title>n2</title>
+<polygon fill="#e2effd" stroke="#3876ad" stroke-width="1.6" points="253,-371.12 99,-371.12 99,-335.12 253,-335.12 253,-371.12"/>
+<text text-anchor="middle" x="176" y="-349.62" font-family="DejaVu Sans,Arial,sans-serif" font-size="15.00" fill="#102f53">HeatWave GenAI</text>
+</g>
+
+<g id="node4" class="node">
+<title>n3</title>
+<polygon fill="#e2effd" stroke="#3876ad" stroke-width="1.6" points="238,-300.06 114,-300.06 114,-264.06 238,-264.06 238,-300.06"/>
+<text text-anchor="middle" x="176" y="-278.56" font-family="DejaVu Sans,Arial,sans-serif" font-size="15.00" fill="#102f53">Query policy</text>
+</g>
+
+<g id="node5" class="node">
+<title>n4</title>
+<polygon fill="#e2effd" stroke="#3876ad" stroke-width="1.6" points="345.5,-217 206.5,-217 206.5,-165 345.5,-165 345.5,-217"/>
+<text text-anchor="middle" x="276" y="-196" font-family="DejaVu Sans,Arial,sans-serif" font-size="15.00" fill="#102f53">Read&#45;only SQL</text>
+<text text-anchor="middle" x="276" y="-179" font-family="DejaVu Sans,Arial,sans-serif" font-size="15.00" fill="#102f53">execution</text>
+</g>
+
+<g id="node6" class="node">
+<title>n5</title>
+<path fill="#eee9ff" stroke="#7651aa" stroke-width="1.6" d="M414,-301.8C414,-304.22 382.62,-306.19 344,-306.19 305.38,-306.19 274,-304.22 274,-301.8 274,-301.8 274,-262.32 274,-262.32 274,-259.9 305.38,-257.94 344,-257.94 382.62,-257.94 414,-259.9 414,-262.32 414,-262.32 414,-301.8 414,-301.8"/>
+<path fill="none" stroke="#7651aa" stroke-width="1.6" d="M414,-301.8C414,-299.38 382.62,-297.41 344,-297.41 305.38,-297.41 274,-299.38 274,-301.8"/>
+<text text-anchor="middle" x="344" y="-278.56" font-family="DejaVu Sans,Arial,sans-serif" font-size="15.00" fill="#3e2466">Governed data</text>
+</g>
+
+<g id="node7" class="node">
+<title>n6</title>
+<polygon fill="#e2effd" stroke="#3876ad" stroke-width="1.6" points="351,-101 201,-101 201,-65 351,-65 351,-101"/>
+<text text-anchor="middle" x="276" y="-79.5" font-family="DejaVu Sans,Arial,sans-serif" font-size="15.00" fill="#102f53">Result formatter</text>
+</g>
+
+<g id="node8" class="node">
+<title>n7</title>
+<polygon fill="#e2effd" stroke="#3876ad" stroke-width="1.6" points="246,-36 112,-36 112,0 246,0 246,-36"/>
+<text text-anchor="middle" x="179" y="-14.5" font-family="DejaVu Sans,Arial,sans-serif" font-size="15.00" fill="#102f53">User response</text>
+</g>
+
+<g id="node9" class="node">
+<title>n8</title>
+<polygon fill="#ffe7e3" stroke="#bc5446" stroke-width="1.6" points="223.5,-151 104.5,-151 104.5,-115 223.5,-115 223.5,-151"/>
+<text text-anchor="middle" x="164" y="-129.5" font-family="DejaVu Sans,Arial,sans-serif" font-size="15.00" fill="#762b25">Clarification</text>
+</g>
+</g>
+</svg>

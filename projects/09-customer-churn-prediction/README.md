@@ -19,11 +19,31 @@ Built and deployed ML models for customer churn analysis. Supervised binary clas
 
 ## Reference architecture
 
-1. Build consented customer and service features
-2. Define churn prediction horizon
-3. Train and validate classifier
-4. Rank accounts by churn risk
-5. Evaluate retention experiments and model drift
+[![Customer churn prediction reference architecture](architecture.svg)](architecture.svg)
+
+## End-to-end workflow
+
+A ranking helps allocate outreach capacity. Measuring the effect of outreach requires a separate evaluation.
+
+[![Customer churn prediction workflow and decision paths](workflow.svg)](workflow.svg)
+
+<details>
+<summary>Read the workflow as text</summary>
+
+| From | Condition | Next step |
+| --- | --- | --- |
+| Start | — | Define the churn horizon |
+| Define the churn horizon | — | Build customer features |
+| Build customer features | — | Split data and train classifier |
+| Split data and train classifier | — | Evaluate on held-out customers |
+| Evaluate on held-out customers | — | Rank churn risk |
+| Rank churn risk | — | Within outreach capacity? |
+| Within outreach capacity? | Yes | Review for outreach |
+| Within outreach capacity? | No | Monitor remaining customers |
+| Review for outreach | — | End |
+| Monitor remaining customers | — | End |
+
+</details>
 
 ## How the local demo works
 

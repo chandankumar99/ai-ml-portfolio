@@ -19,11 +19,31 @@ Worked on sales-quantity forecasting using Oracle MySQL HeatWave ML, considering
 
 ## Reference architecture
 
-1. Ingest historical sales by branch, product and location
-2. Aggregate by consistent time interval
-3. Generate lag, seasonality and calendar features
-4. Train with chronological split and compare baseline
-5. Serve forecasts and monitor forecast error
+[![Demand forecasting reference architecture](architecture.svg)](architecture.svg)
+
+## End-to-end workflow
+
+This reference design covers data transfer and planning. The local experiment compares rolling one-month forecasts with the same month last year.
+
+[![Demand forecasting workflow and decision paths](workflow.svg)](workflow.svg)
+
+<details>
+<summary>Read the workflow as text</summary>
+
+| From | Condition | Next step |
+| --- | --- | --- |
+| Start | — | Group monthly sales by planning unit |
+| Group monthly sales by planning unit | — | Build lag and seasonal features |
+| Build lag and seasonal features | — | Reserve the latest months |
+| Reserve the latest months | — | Train on earlier months |
+| Train on earlier months | — | Compare forecast and seasonal baseline |
+| Compare forecast and seasonal baseline | — | Lower test error? |
+| Lower test error? | Yes | Share forecast with planners |
+| Lower test error? | No | Revisit features and retain baseline |
+| Share forecast with planners | — | End |
+| Revisit features and retain baseline | — | End |
+
+</details>
 
 ## How the local demo works
 

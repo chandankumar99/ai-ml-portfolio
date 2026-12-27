@@ -19,11 +19,32 @@ Supported enterprise adoption of HeatWave GenAI and analytics and worked on a Ge
 
 ## Reference architecture
 
-1. Natural-language query
-2. Resolve allowed analytical intent and schema
-3. Generate or select bounded read-only query
-4. Run with least privilege
-5. Return results and evaluate correctness
+[![Natural-language analytics reference architecture](architecture.svg)](architecture.svg)
+
+## End-to-end workflow
+
+The proof-of-concept design separates language interpretation from query execution. The local SQLite demo permits only predefined queries.
+
+[![Natural-language analytics workflow and decision paths](workflow.svg)](workflow.svg)
+
+<details>
+<summary>Read the workflow as text</summary>
+
+| From | Condition | Next step |
+| --- | --- | --- |
+| Start | — | Interpret analytical question |
+| Interpret analytical question | — | Supported intent? |
+| Supported intent? | No | Ask for clarification |
+| Supported intent? | Yes | Select a bounded query |
+| Select a bounded query | — | Read-only and approved? |
+| Read-only and approved? | No | Decline execution |
+| Read-only and approved? | Yes | Run query and check results |
+| Run query and check results | — | Return answer with evidence |
+| Return answer with evidence | — | End |
+| Ask for clarification | — | End |
+| Decline execution | — | End |
+
+</details>
 
 ## How the local demo works
 

@@ -1,0 +1,119 @@
+<svg width="389pt" height="494pt"
+ viewBox="0.00 0.00 389.00 494.12" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 476.12)">
+<title>Demand forecasting architecture</title>
+<polygon fill="#f8fafc" stroke="transparent" points="-18,18 -18,-476.12 371,-476.12 371,18 -18,18"/>
+
+<g id="edge1" class="edge">
+<title>n0&#45;&gt;n1</title>
+<path fill="none" stroke="#506783" stroke-width="1.5" d="M86.5,-405.71C86.5,-399.73 86.5,-393.29 86.5,-387.09"/>
+<polygon fill="#506783" stroke="#506783" stroke-width="1.5" points="89.09,-386.83 86.5,-379.43 83.91,-386.83 89.09,-386.83"/>
+</g>
+
+<g id="edge2" class="edge">
+<title>n1&#45;&gt;n2</title>
+<path fill="none" stroke="#506783" stroke-width="1.5" d="M86.5,-330.72C86.5,-324.02 86.5,-316.62 86.5,-309.55"/>
+<polygon fill="#506783" stroke="#506783" stroke-width="1.5" points="89.09,-309.47 86.5,-302.07 83.91,-309.47 89.09,-309.47"/>
+</g>
+
+<g id="edge3" class="edge">
+<title>n2&#45;&gt;n4</title>
+<path fill="none" stroke="#506783" stroke-width="1.5" d="M114.6,-253.64C123.86,-245.94 134.11,-237.42 143.23,-229.84"/>
+<polygon fill="#506783" stroke="#506783" stroke-width="1.5" points="145,-231.73 149.04,-225.01 141.69,-227.75 145,-231.73"/>
+</g>
+
+<g id="edge4" class="edge">
+<title>n3&#45;&gt;n4</title>
+<path fill="none" stroke="#506783" stroke-width="1.5" d="M222.07,-251.7C213.59,-244.65 204.44,-237.05 196.19,-230.19"/>
+<polygon fill="#506783" stroke="#506783" stroke-width="1.5" points="197.43,-227.85 190.09,-225.12 194.12,-231.84 197.43,-227.85"/>
+</g>
+
+<g id="edge5" class="edge">
+<title>n4&#45;&gt;n5</title>
+<path fill="none" stroke="#506783" stroke-width="1.5" d="M143.67,-188.68C133.3,-181.73 121.25,-173.65 110.35,-166.35"/>
+<polygon fill="#506783" stroke="#506783" stroke-width="1.5" points="111.67,-164.12 104.08,-162.15 108.79,-168.42 111.67,-164.12"/>
+</g>
+
+<g id="edge6" class="edge">
+<title>n4&#45;&gt;n6</title>
+<path fill="none" stroke="#506783" stroke-width="1.5" d="M195.33,-188.68C205.7,-181.73 217.75,-173.65 228.65,-166.35"/>
+<polygon fill="#506783" stroke="#506783" stroke-width="1.5" points="230.21,-168.42 234.92,-162.15 227.33,-164.12 230.21,-168.42"/>
+</g>
+
+<g id="edge7" class="edge">
+<title>n5&#45;&gt;n7</title>
+<path fill="none" stroke="#506783" stroke-width="1.5" d="M104.33,-125.68C114.7,-118.73 126.75,-110.65 137.65,-103.35"/>
+<polygon fill="#506783" stroke="#506783" stroke-width="1.5" points="139.21,-105.42 143.92,-99.15 136.33,-101.12 139.21,-105.42"/>
+</g>
+
+<g id="edge8" class="edge">
+<title>n6&#45;&gt;n7</title>
+<path fill="none" stroke="#506783" stroke-width="1.5" d="M234.67,-125.68C224.3,-118.73 212.25,-110.65 201.35,-103.35"/>
+<polygon fill="#506783" stroke="#506783" stroke-width="1.5" points="202.67,-101.12 195.08,-99.15 199.79,-105.42 202.67,-101.12"/>
+</g>
+
+<g id="edge9" class="edge">
+<title>n7&#45;&gt;n8</title>
+<path fill="none" stroke="#506783" stroke-width="1.5" d="M169.5,-62.68C169.5,-56.84 169.5,-50.19 169.5,-43.88"/>
+<polygon fill="#506783" stroke="#506783" stroke-width="1.5" points="172.09,-43.55 169.5,-36.15 166.91,-43.55 172.09,-43.55"/>
+</g>
+
+<g id="node1" class="node">
+<title>n0</title>
+<polygon fill="#e2effd" stroke="#3876ad" stroke-width="1.6" points="164.5,-458.12 8.5,-458.12 8.5,-406.12 164.5,-406.12 164.5,-458.12"/>
+<text text-anchor="middle" x="86.5" y="-437.12" font-family="DejaVu Sans,Arial,sans-serif" font-size="15.00" fill="#102f53">PostgreSQL sales</text>
+<text text-anchor="middle" x="86.5" y="-420.12" font-family="DejaVu Sans,Arial,sans-serif" font-size="15.00" fill="#102f53">data</text>
+</g>
+
+<g id="node2" class="node">
+<title>n1</title>
+<path fill="#eee9ff" stroke="#7651aa" stroke-width="1.6" d="M173,-374.8C173,-377.22 134.23,-379.19 86.5,-379.19 38.77,-379.19 0,-377.22 0,-374.8 0,-374.8 0,-335.32 0,-335.32 0,-332.9 38.77,-330.94 86.5,-330.94 134.23,-330.94 173,-332.9 173,-335.32 173,-335.32 173,-374.8 173,-374.8"/>
+<path fill="none" stroke="#7651aa" stroke-width="1.6" d="M173,-374.8C173,-372.38 134.23,-370.41 86.5,-370.41 38.77,-370.41 0,-372.38 0,-374.8"/>
+<text text-anchor="middle" x="86.5" y="-351.56" font-family="DejaVu Sans,Arial,sans-serif" font-size="15.00" fill="#3e2466">OCI Object Storage</text>
+</g>
+
+<g id="node3" class="node">
+<title>n2</title>
+<path fill="#eee9ff" stroke="#7651aa" stroke-width="1.6" d="M149,-297.74C149,-300.16 120.99,-302.13 86.5,-302.13 52.01,-302.13 24,-300.16 24,-297.74 24,-297.74 24,-258.26 24,-258.26 24,-255.84 52.01,-253.87 86.5,-253.87 120.99,-253.87 149,-255.84 149,-258.26 149,-258.26 149,-297.74 149,-297.74"/>
+<path fill="none" stroke="#7651aa" stroke-width="1.6" d="M149,-297.74C149,-295.32 120.99,-293.35 86.5,-293.35 52.01,-293.35 24,-295.32 24,-297.74"/>
+<text text-anchor="middle" x="86.5" y="-274.5" font-family="DejaVu Sans,Arial,sans-serif" font-size="15.00" fill="#3e2466">Sales history</text>
+</g>
+
+<g id="node4" class="node">
+<title>n3</title>
+<polygon fill="#e2effd" stroke="#3876ad" stroke-width="1.6" points="331.5,-304 173.5,-304 173.5,-252 331.5,-252 331.5,-304"/>
+<text text-anchor="middle" x="252.5" y="-283" font-family="DejaVu Sans,Arial,sans-serif" font-size="15.00" fill="#102f53">Branch, item and</text>
+<text text-anchor="middle" x="252.5" y="-266" font-family="DejaVu Sans,Arial,sans-serif" font-size="15.00" fill="#102f53">location</text>
+</g>
+
+<g id="node5" class="node">
+<title>n4</title>
+<polygon fill="#e2effd" stroke="#3876ad" stroke-width="1.6" points="238,-225 101,-225 101,-189 238,-189 238,-225"/>
+<text text-anchor="middle" x="169.5" y="-203.5" font-family="DejaVu Sans,Arial,sans-serif" font-size="15.00" fill="#102f53">Monthly series</text>
+</g>
+
+<g id="node6" class="node">
+<title>n5</title>
+<polygon fill="#e2effd" stroke="#3876ad" stroke-width="1.6" points="143.5,-162 13.5,-162 13.5,-126 143.5,-126 143.5,-162"/>
+<text text-anchor="middle" x="78.5" y="-140.5" font-family="DejaVu Sans,Arial,sans-serif" font-size="15.00" fill="#102f53">HeatWave ML</text>
+</g>
+
+<g id="node7" class="node">
+<title>n6</title>
+<polygon fill="#e2effd" stroke="#3876ad" stroke-width="1.6" points="353,-162 168,-162 168,-126 353,-126 353,-162"/>
+<text text-anchor="middle" x="260.5" y="-140.5" font-family="DejaVu Sans,Arial,sans-serif" font-size="15.00" fill="#102f53">Seasonal benchmark</text>
+</g>
+
+<g id="node8" class="node">
+<title>n7</title>
+<polygon fill="#e2effd" stroke="#3876ad" stroke-width="1.6" points="261,-99 78,-99 78,-63 261,-63 261,-99"/>
+<text text-anchor="middle" x="169.5" y="-77.5" font-family="DejaVu Sans,Arial,sans-serif" font-size="15.00" fill="#102f53">Forecast comparison</text>
+</g>
+
+<g id="node9" class="node">
+<title>n8</title>
+<polygon fill="#d6f5eb" stroke="#198372" stroke-width="1.6" points="238,-36 101,-36 101,0 238,0 238,-36"/>
+<text text-anchor="middle" x="169.5" y="-14.5" font-family="DejaVu Sans,Arial,sans-serif" font-size="15.00" fill="#13483e">Planning team</text>
+</g>
+</g>
+</svg>

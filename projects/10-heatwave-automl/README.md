@@ -19,11 +19,31 @@ Authored technical material on banking outlier/anomaly detection with Oracle MyS
 
 ## Reference architecture
 
-1. Prepare features within governed data platform
-2. Train candidate models
-3. Evaluate and select model
-4. Store model and serve inference
-5. Visualize predictions and monitor performance
+[![HeatWave AutoML reference architecture](architecture.svg)](architecture.svg)
+
+## End-to-end workflow
+
+Model selection uses training folds. The held-out set provides a separate assessment of the selected model.
+
+[![HeatWave AutoML workflow and decision paths](workflow.svg)](workflow.svg)
+
+<details>
+<summary>Read the workflow as text</summary>
+
+| From | Condition | Next step |
+| --- | --- | --- |
+| Start | — | Reserve a test set |
+| Reserve a test set | — | Compare candidates on training folds |
+| Compare candidates on training folds | — | Select best validation score |
+| Select best validation score | — | Refit selected model |
+| Refit selected model | — | Evaluate on untouched test data |
+| Evaluate on untouched test data | — | Meets requirements? |
+| Meets requirements? | Yes | Register for inference |
+| Meets requirements? | No | Review model limitations |
+| Register for inference | — | End |
+| Review model limitations | — | End |
+
+</details>
 
 ## How the local demo works
 

@@ -1,0 +1,120 @@
+<svg width="434pt" height="627pt"
+ viewBox="0.00 0.00 433.50 627.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 609)">
+<title>Database anomaly detection workflow</title>
+<polygon fill="#f8fafc" stroke="transparent" points="-18,18 -18,-609 415.5,-609 415.5,18 -18,18"/>
+
+<g id="edge1" class="edge">
+<title>n0&#45;&gt;n1</title>
+<path fill="none" stroke="#506783" stroke-width="1.5" d="M199,-534.58C199,-527.98 199,-520.86 199,-514.04"/>
+<polygon fill="#506783" stroke="#506783" stroke-width="1.5" points="201.59,-513.61 199,-506.21 196.41,-513.61 201.59,-513.61"/>
+</g>
+
+<g id="edge2" class="edge">
+<title>n1&#45;&gt;n2</title>
+<path fill="none" stroke="#506783" stroke-width="1.5" d="M199,-453.57C199,-446.88 199,-439.57 199,-432.56"/>
+<polygon fill="#506783" stroke="#506783" stroke-width="1.5" points="201.59,-432.51 199,-425.11 196.41,-432.51 201.59,-432.51"/>
+</g>
+
+<g id="edge3" class="edge">
+<title>n2&#45;&gt;n3</title>
+<path fill="none" stroke="#506783" stroke-width="1.5" d="M199,-372.77C199,-366.01 199,-358.7 199,-351.96"/>
+<polygon fill="#506783" stroke="#506783" stroke-width="1.5" points="201.59,-351.76 199,-344.36 196.41,-351.76 201.59,-351.76"/>
+</g>
+
+<g id="edge4" class="edge">
+<title>n3&#45;&gt;n4</title>
+<path fill="none" stroke="#506783" stroke-width="1.5" d="M199,-307.78C199,-301.26 199,-293.69 199,-286.61"/>
+<polygon fill="#506783" stroke="#506783" stroke-width="1.5" points="201.59,-286.59 199,-279.19 196.41,-286.59 201.59,-286.59"/>
+</g>
+
+<g id="edge5" class="edge">
+<title>n4&#45;&gt;n5</title>
+<path fill="none" stroke="#506783" stroke-width="1.5" d="M179.74,-246.24C164.24,-235.17 142.17,-219.41 124.3,-206.64"/>
+<polygon fill="#506783" stroke="#506783" stroke-width="1.5" points="125.46,-204.29 117.93,-202.09 122.44,-208.5 125.46,-204.29"/>
+<text text-anchor="middle" x="163" y="-219.4" font-family="DejaVu Sans,Arial,sans-serif" font-size="12.00" fill="#334155">Yes</text>
+</g>
+
+<g id="edge6" class="edge">
+<title>n4&#45;&gt;n6</title>
+<path fill="none" stroke="#506783" stroke-width="1.5" d="M218.44,-246.24C234.09,-235.17 256.37,-219.41 274.41,-206.64"/>
+<polygon fill="#506783" stroke="#506783" stroke-width="1.5" points="276.3,-208.48 280.84,-202.09 273.31,-204.25 276.3,-208.48"/>
+<text text-anchor="middle" x="266.5" y="-219.4" font-family="DejaVu Sans,Arial,sans-serif" font-size="12.00" fill="#334155">No</text>
+</g>
+
+<g id="edge7" class="edge">
+<title>n5&#45;&gt;n7</title>
+<path fill="none" stroke="#506783" stroke-width="1.5" d="M119.15,-165.99C130,-158.66 143.01,-149.86 155.35,-141.51"/>
+<polygon fill="#506783" stroke="#506783" stroke-width="1.5" points="157.05,-143.49 161.73,-137.2 154.15,-139.2 157.05,-143.49"/>
+</g>
+
+<g id="edge8" class="edge">
+<title>n6&#45;&gt;n7</title>
+<path fill="none" stroke="#506783" stroke-width="1.5" d="M279.61,-165.99C268.66,-158.66 255.52,-149.86 243.06,-141.51"/>
+<polygon fill="#506783" stroke="#506783" stroke-width="1.5" points="244.22,-139.17 236.63,-137.2 241.33,-143.47 244.22,-139.17"/>
+</g>
+
+<g id="edge9" class="edge">
+<title>n7&#45;&gt;n8</title>
+<path fill="none" stroke="#506783" stroke-width="1.5" d="M199,-84.82C199,-78.13 199,-70.79 199,-63.7"/>
+<polygon fill="#506783" stroke="#506783" stroke-width="1.5" points="201.59,-63.54 199,-56.14 196.41,-63.54 201.59,-63.54"/>
+</g>
+
+<g id="node1" class="node">
+<title>n0</title>
+<ellipse fill="#115e59" stroke="#115e59" stroke-width="1.6" cx="199" cy="-563" rx="28" ry="28"/>
+<text text-anchor="middle" x="199" y="-559.5" font-family="DejaVu Sans,Arial,sans-serif" font-size="15.00" fill="white">Start</text>
+</g>
+
+<g id="node2" class="node">
+<title>n1</title>
+<polygon fill="#e2effd" stroke="#3876ad" stroke-width="1.6" points="305,-506 93,-506 93,-454 305,-454 305,-506"/>
+<text text-anchor="middle" x="199" y="-485" font-family="DejaVu Sans,Arial,sans-serif" font-size="15.00" fill="#102f53">Collect comparable time</text>
+<text text-anchor="middle" x="199" y="-468" font-family="DejaVu Sans,Arial,sans-serif" font-size="15.00" fill="#102f53">windows</text>
+</g>
+
+<g id="node3" class="node">
+<title>n2</title>
+<polygon fill="#e2effd" stroke="#3876ad" stroke-width="1.6" points="296,-425 102,-425 102,-373 296,-373 296,-425"/>
+<text text-anchor="middle" x="199" y="-404" font-family="DejaVu Sans,Arial,sans-serif" font-size="15.00" fill="#102f53">Fit baseline on normal</text>
+<text text-anchor="middle" x="199" y="-387" font-family="DejaVu Sans,Arial,sans-serif" font-size="15.00" fill="#102f53">history</text>
+</g>
+
+<g id="node4" class="node">
+<title>n3</title>
+<polygon fill="#e2effd" stroke="#3876ad" stroke-width="1.6" points="302,-344 96,-344 96,-308 302,-308 302,-344"/>
+<text text-anchor="middle" x="199" y="-322.5" font-family="DejaVu Sans,Arial,sans-serif" font-size="15.00" fill="#102f53">Score new observations</text>
+</g>
+
+<g id="node5" class="node">
+<title>n4</title>
+<polygon fill="#fff1cb" stroke="#bd7a14" stroke-width="1.6" points="199,-279 100.96,-261 199,-243 297.04,-261 199,-279"/>
+<text text-anchor="middle" x="199" y="-257.5" font-family="DejaVu Sans,Arial,sans-serif" font-size="15.00" fill="#62370a">Anomalous?</text>
+</g>
+
+<g id="node6" class="node">
+<title>n5</title>
+<polygon fill="#e2effd" stroke="#3876ad" stroke-width="1.6" points="188,-202 0,-202 0,-166 188,-166 188,-202"/>
+<text text-anchor="middle" x="94" y="-180.5" font-family="DejaVu Sans,Arial,sans-serif" font-size="15.00" fill="#102f53">Flag for investigation</text>
+</g>
+
+<g id="node7" class="node">
+<title>n6</title>
+<polygon fill="#e2effd" stroke="#3876ad" stroke-width="1.6" points="397.5,-202 212.5,-202 212.5,-166 397.5,-166 397.5,-202"/>
+<text text-anchor="middle" x="305" y="-180.5" font-family="DejaVu Sans,Arial,sans-serif" font-size="15.00" fill="#102f53">Track normal activity</text>
+</g>
+
+<g id="node8" class="node">
+<title>n7</title>
+<polygon fill="#d6f5eb" stroke="#198372" stroke-width="1.6" points="310,-137 88,-137 88,-85 310,-85 310,-137"/>
+<text text-anchor="middle" x="199" y="-116" font-family="DejaVu Sans,Arial,sans-serif" font-size="15.00" fill="#13483e">Evaluate false alarms and</text>
+<text text-anchor="middle" x="199" y="-99" font-family="DejaVu Sans,Arial,sans-serif" font-size="15.00" fill="#13483e">drift</text>
+</g>
+
+<g id="node9" class="node">
+<title>n8</title>
+<ellipse fill="#115e59" stroke="#115e59" stroke-width="1.6" cx="199" cy="-28" rx="28" ry="28"/>
+<text text-anchor="middle" x="199" y="-24.5" font-family="DejaVu Sans,Arial,sans-serif" font-size="15.00" fill="white">End</text>
+</g>
+</g>
+</svg>

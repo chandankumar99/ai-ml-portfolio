@@ -1,0 +1,118 @@
+<svg width="374pt" height="630pt"
+ viewBox="0.00 0.00 374.00 630.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 612)">
+<title>AnythingLLM incident analytics workflow</title>
+<polygon fill="#f8fafc" stroke="transparent" points="-18,18 -18,-612 356,-612 356,18 -18,18"/>
+
+<g id="edge1" class="edge">
+<title>n0&#45;&gt;n1</title>
+<path fill="none" stroke="#506783" stroke-width="1.5" d="M167.5,-537.58C167.5,-530.98 167.5,-523.86 167.5,-517.04"/>
+<polygon fill="#506783" stroke="#506783" stroke-width="1.5" points="170.09,-516.61 167.5,-509.21 164.91,-516.61 170.09,-516.61"/>
+</g>
+
+<g id="edge2" class="edge">
+<title>n1&#45;&gt;n2</title>
+<path fill="none" stroke="#506783" stroke-width="1.5" d="M167.5,-456.77C167.5,-450.01 167.5,-442.7 167.5,-435.96"/>
+<polygon fill="#506783" stroke="#506783" stroke-width="1.5" points="170.09,-435.76 167.5,-428.36 164.91,-435.76 170.09,-435.76"/>
+</g>
+
+<g id="edge3" class="edge">
+<title>n2&#45;&gt;n3</title>
+<path fill="none" stroke="#506783" stroke-width="1.5" d="M167.5,-391.78C167.5,-385.26 167.5,-377.69 167.5,-370.61"/>
+<polygon fill="#506783" stroke="#506783" stroke-width="1.5" points="170.09,-370.59 167.5,-363.19 164.91,-370.59 170.09,-370.59"/>
+</g>
+
+<g id="edge4" class="edge">
+<title>n3&#45;&gt;n4</title>
+<path fill="none" stroke="#506783" stroke-width="1.5" d="M153.74,-328.82C144.13,-318.23 131.14,-303.9 120.28,-291.92"/>
+<polygon fill="#506783" stroke="#506783" stroke-width="1.5" points="122.03,-290 115.14,-286.25 118.2,-293.48 122.03,-290"/>
+<text text-anchor="middle" x="156.5" y="-303.4" font-family="DejaVu Sans,Arial,sans-serif" font-size="12.00" fill="#334155">Count</text>
+</g>
+
+<g id="edge7" class="edge">
+<title>n3&#45;&gt;n6</title>
+<path fill="none" stroke="#506783" stroke-width="1.5" d="M181.02,-328.67C190.33,-317.47 202.43,-301.59 210.5,-286 217.46,-272.55 222.83,-256.45 226.53,-243.41"/>
+<polygon fill="#506783" stroke="#506783" stroke-width="1.5" points="229.06,-243.94 228.5,-236.12 224.06,-242.58 229.06,-243.94"/>
+<text text-anchor="middle" x="223.5" y="-303.4" font-family="DejaVu Sans,Arial,sans-serif" font-size="12.00" fill="#334155">Search</text>
+</g>
+
+<g id="edge5" class="edge">
+<title>n4&#45;&gt;n5</title>
+<path fill="none" stroke="#506783" stroke-width="1.5" d="M101.07,-249.93C102.49,-234.43 104.61,-211.37 106.22,-193.83"/>
+<polygon fill="#506783" stroke="#506783" stroke-width="1.5" points="108.82,-193.81 106.92,-186.2 103.66,-193.34 108.82,-193.81"/>
+</g>
+
+<g id="edge6" class="edge">
+<title>n5&#45;&gt;n7</title>
+<path fill="none" stroke="#506783" stroke-width="1.5" d="M124.9,-149.78C131.64,-142.7 139.55,-134.39 146.77,-126.82"/>
+<polygon fill="#506783" stroke="#506783" stroke-width="1.5" points="148.9,-128.34 152.12,-121.19 145.15,-124.77 148.9,-128.34"/>
+</g>
+
+<g id="edge8" class="edge">
+<title>n6&#45;&gt;n7</title>
+<path fill="none" stroke="#506783" stroke-width="1.5" d="M225.59,-199.76C219.8,-185.95 210.99,-166.28 201.5,-150 197.1,-142.46 191.79,-134.61 186.72,-127.58"/>
+<polygon fill="#506783" stroke="#506783" stroke-width="1.5" points="188.63,-125.82 182.16,-121.39 184.46,-128.88 188.63,-125.82"/>
+</g>
+
+<g id="edge9" class="edge">
+<title>n7&#45;&gt;n8</title>
+<path fill="none" stroke="#506783" stroke-width="1.5" d="M168.5,-84.7C168.5,-78.45 168.5,-71.14 168.5,-63.92"/>
+<polygon fill="#506783" stroke="#506783" stroke-width="1.5" points="171.09,-63.56 168.5,-56.16 165.91,-63.56 171.09,-63.56"/>
+</g>
+
+<g id="node1" class="node">
+<title>n0</title>
+<ellipse fill="#115e59" stroke="#115e59" stroke-width="1.6" cx="167.5" cy="-566" rx="28" ry="28"/>
+<text text-anchor="middle" x="167.5" y="-562.5" font-family="DejaVu Sans,Arial,sans-serif" font-size="15.00" fill="white">Start</text>
+</g>
+
+<g id="node2" class="node">
+<title>n1</title>
+<polygon fill="#e2effd" stroke="#3876ad" stroke-width="1.6" points="279,-509 56,-509 56,-457 279,-457 279,-509"/>
+<text text-anchor="middle" x="167.5" y="-488" font-family="DejaVu Sans,Arial,sans-serif" font-size="15.00" fill="#102f53">Read workbook and index</text>
+<text text-anchor="middle" x="167.5" y="-471" font-family="DejaVu Sans,Arial,sans-serif" font-size="15.00" fill="#102f53">records</text>
+</g>
+
+<g id="node3" class="node">
+<title>n2</title>
+<polygon fill="#e2effd" stroke="#3876ad" stroke-width="1.6" points="264.5,-428 70.5,-428 70.5,-392 264.5,-392 264.5,-428"/>
+<text text-anchor="middle" x="167.5" y="-406.5" font-family="DejaVu Sans,Arial,sans-serif" font-size="15.00" fill="#102f53">Interpret the question</text>
+</g>
+
+<g id="node4" class="node">
+<title>n3</title>
+<polygon fill="#fff1cb" stroke="#bd7a14" stroke-width="1.6" points="167.5,-363 34.67,-345 167.5,-327 300.33,-345 167.5,-363"/>
+<text text-anchor="middle" x="167.5" y="-341.5" font-family="DejaVu Sans,Arial,sans-serif" font-size="15.00" fill="#62370a">Count or search?</text>
+</g>
+
+<g id="node5" class="node">
+<title>n4</title>
+<polygon fill="#e2effd" stroke="#3876ad" stroke-width="1.6" points="199,-286 0,-286 0,-250 199,-250 199,-286"/>
+<text text-anchor="middle" x="99.5" y="-264.5" font-family="DejaVu Sans,Arial,sans-serif" font-size="15.00" fill="#102f53">Filter by type and date</text>
+</g>
+
+<g id="node6" class="node">
+<title>n5</title>
+<polygon fill="#e2effd" stroke="#3876ad" stroke-width="1.6" points="189.5,-186 27.5,-186 27.5,-150 189.5,-150 189.5,-186"/>
+<text text-anchor="middle" x="108.5" y="-164.5" font-family="DejaVu Sans,Arial,sans-serif" font-size="15.00" fill="#102f53">Count distinct IDs</text>
+</g>
+
+<g id="node7" class="node">
+<title>n6</title>
+<polygon fill="#e2effd" stroke="#3876ad" stroke-width="1.6" points="338,-236 127,-236 127,-200 338,-200 338,-236"/>
+<text text-anchor="middle" x="232.5" y="-214.5" font-family="DejaVu Sans,Arial,sans-serif" font-size="15.00" fill="#102f53">Rank relevant messages</text>
+</g>
+
+<g id="node8" class="node">
+<title>n7</title>
+<polygon fill="#d6f5eb" stroke="#198372" stroke-width="1.6" points="289.5,-121 47.5,-121 47.5,-85 289.5,-85 289.5,-121"/>
+<text text-anchor="middle" x="168.5" y="-99.5" font-family="DejaVu Sans,Arial,sans-serif" font-size="15.00" fill="#13483e">Return evidence and answer</text>
+</g>
+
+<g id="node9" class="node">
+<title>n8</title>
+<ellipse fill="#115e59" stroke="#115e59" stroke-width="1.6" cx="168.5" cy="-28" rx="28" ry="28"/>
+<text text-anchor="middle" x="168.5" y="-24.5" font-family="DejaVu Sans,Arial,sans-serif" font-size="15.00" fill="white">End</text>
+</g>
+</g>
+</svg>

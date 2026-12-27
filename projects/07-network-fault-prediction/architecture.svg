@@ -1,0 +1,119 @@
+<svg width="475pt" height="457pt"
+ viewBox="0.00 0.00 475.00 456.50" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 438.5)">
+<title>Network fault prediction architecture</title>
+<polygon fill="#f8fafc" stroke="transparent" points="-18,18 -18,-438.5 457,-438.5 457,18 -18,18"/>
+
+<g id="edge1" class="edge">
+<title>n0&#45;&gt;n3</title>
+<path fill="none" stroke="#506783" stroke-width="1.5" d="M77.29,-384.45C92.6,-376.61 110.89,-367.24 126.96,-359.01"/>
+<polygon fill="#506783" stroke="#506783" stroke-width="1.5" points="128.28,-361.24 133.69,-355.56 125.92,-356.63 128.28,-361.24"/>
+</g>
+
+<g id="edge2" class="edge">
+<title>n1&#45;&gt;n3</title>
+<path fill="none" stroke="#506783" stroke-width="1.5" d="M167,-384.28C167,-377.76 167,-370.19 167,-363.11"/>
+<polygon fill="#506783" stroke="#506783" stroke-width="1.5" points="169.59,-363.09 167,-355.69 164.41,-363.09 169.59,-363.09"/>
+</g>
+
+<g id="edge3" class="edge">
+<title>n2&#45;&gt;n3</title>
+<path fill="none" stroke="#506783" stroke-width="1.5" d="M263.28,-384.45C246.7,-376.54 226.86,-367.07 209.51,-358.79"/>
+<polygon fill="#506783" stroke="#506783" stroke-width="1.5" points="210.54,-356.41 202.75,-355.56 208.31,-361.09 210.54,-356.41"/>
+</g>
+
+<g id="edge4" class="edge">
+<title>n3&#45;&gt;n5</title>
+<path fill="none" stroke="#506783" stroke-width="1.5" d="M193.93,-319.38C205.61,-311.95 219.8,-302.93 233.77,-294.04"/>
+<polygon fill="#506783" stroke="#506783" stroke-width="1.5" points="235.31,-296.13 240.17,-289.98 232.54,-291.76 235.31,-296.13"/>
+</g>
+
+<g id="edge8" class="edge">
+<title>n3&#45;&gt;n7</title>
+<path fill="none" stroke="#506783" stroke-width="1.5" d="M168.44,-319.14C172.09,-275.25 181.7,-159.71 185.94,-108.75"/>
+<polygon fill="#506783" stroke="#506783" stroke-width="1.5" points="188.54,-108.73 186.57,-101.14 183.38,-108.3 188.54,-108.73"/>
+<text text-anchor="middle" x="207" y="-195.4" font-family="DejaVu Sans,Arial,sans-serif" font-size="12.00" fill="#334155">new data</text>
+</g>
+
+<g id="edge5" class="edge">
+<title>n4&#45;&gt;n5</title>
+<path fill="none" stroke="#506783" stroke-width="1.5" d="M343.64,-319.38C338.4,-312.66 332.15,-304.65 325.87,-296.6"/>
+<polygon fill="#506783" stroke="#506783" stroke-width="1.5" points="327.68,-294.71 321.09,-290.47 323.6,-297.9 327.68,-294.71"/>
+</g>
+
+<g id="edge6" class="edge">
+<title>n5&#45;&gt;n6</title>
+<path fill="none" stroke="#506783" stroke-width="1.5" d="M289.9,-219.21C288.58,-208.05 287.14,-195.91 285.92,-185.61"/>
+<polygon fill="#506783" stroke="#506783" stroke-width="1.5" points="288.48,-185.19 285.03,-178.15 283.33,-185.8 288.48,-185.19"/>
+</g>
+
+<g id="edge7" class="edge">
+<title>n6&#45;&gt;n7</title>
+<path fill="none" stroke="#506783" stroke-width="1.5" d="M261.44,-141.98C247.93,-131.32 230.39,-117.46 215.83,-105.97"/>
+<polygon fill="#506783" stroke="#506783" stroke-width="1.5" points="217.21,-103.76 209.8,-101.21 214,-107.83 217.21,-103.76"/>
+<text text-anchor="middle" x="260" y="-118.4" font-family="DejaVu Sans,Arial,sans-serif" font-size="12.00" fill="#334155">model</text>
+</g>
+
+<g id="edge9" class="edge">
+<title>n7&#45;&gt;n8</title>
+<path fill="none" stroke="#506783" stroke-width="1.5" d="M188,-64.78C188,-58.26 188,-50.69 188,-43.61"/>
+<polygon fill="#506783" stroke="#506783" stroke-width="1.5" points="190.59,-43.59 188,-36.19 185.41,-43.59 190.59,-43.59"/>
+</g>
+
+<g id="node1" class="node">
+<title>n0</title>
+<polygon fill="#e2effd" stroke="#3876ad" stroke-width="1.6" points="88,-420.5 0,-420.5 0,-384.5 88,-384.5 88,-420.5"/>
+<text text-anchor="middle" x="44" y="-399" font-family="DejaVu Sans,Arial,sans-serif" font-size="15.00" fill="#102f53">Latency</text>
+</g>
+
+<g id="node2" class="node">
+<title>n1</title>
+<polygon fill="#e2effd" stroke="#3876ad" stroke-width="1.6" points="222,-420.5 112,-420.5 112,-384.5 222,-384.5 222,-420.5"/>
+<text text-anchor="middle" x="167" y="-399" font-family="DejaVu Sans,Arial,sans-serif" font-size="15.00" fill="#102f53">Packet loss</text>
+</g>
+
+<g id="node3" class="node">
+<title>n2</title>
+<polygon fill="#e2effd" stroke="#3876ad" stroke-width="1.6" points="351.5,-420.5 246.5,-420.5 246.5,-384.5 351.5,-384.5 351.5,-420.5"/>
+<text text-anchor="middle" x="299" y="-399" font-family="DejaVu Sans,Arial,sans-serif" font-size="15.00" fill="#102f53">Utilization</text>
+</g>
+
+<g id="node4" class="node">
+<title>n3</title>
+<polygon fill="#e2effd" stroke="#3876ad" stroke-width="1.6" points="250.5,-355.5 83.5,-355.5 83.5,-319.5 250.5,-319.5 250.5,-355.5"/>
+<text text-anchor="middle" x="167" y="-334" font-family="DejaVu Sans,Arial,sans-serif" font-size="15.00" fill="#102f53">Pre&#45;event features</text>
+</g>
+
+<g id="node5" class="node">
+<title>n4</title>
+<polygon fill="#e2effd" stroke="#3876ad" stroke-width="1.6" points="439,-355.5 275,-355.5 275,-319.5 439,-319.5 439,-355.5"/>
+<text text-anchor="middle" x="357" y="-334" font-family="DejaVu Sans,Arial,sans-serif" font-size="15.00" fill="#102f53">Future fault labels</text>
+</g>
+
+<g id="node6" class="node">
+<title>n5</title>
+<path fill="#eee9ff" stroke="#7651aa" stroke-width="1.6" d="M383.5,-283.8C383.5,-287.36 343.38,-290.25 294,-290.25 244.62,-290.25 204.5,-287.36 204.5,-283.8 204.5,-283.8 204.5,-225.7 204.5,-225.7 204.5,-222.14 244.62,-219.25 294,-219.25 343.38,-219.25 383.5,-222.14 383.5,-225.7 383.5,-225.7 383.5,-283.8 383.5,-283.8"/>
+<path fill="none" stroke="#7651aa" stroke-width="1.6" d="M383.5,-283.8C383.5,-280.24 343.38,-277.34 294,-277.34 244.62,-277.34 204.5,-280.24 204.5,-283.8"/>
+<text text-anchor="middle" x="294" y="-259.75" font-family="DejaVu Sans,Arial,sans-serif" font-size="15.00" fill="#3e2466">Time&#45;based training</text>
+<text text-anchor="middle" x="294" y="-242.75" font-family="DejaVu Sans,Arial,sans-serif" font-size="15.00" fill="#3e2466">set</text>
+</g>
+
+<g id="node7" class="node">
+<title>n6</title>
+<polygon fill="#e2effd" stroke="#3876ad" stroke-width="1.6" points="351,-178 215,-178 215,-142 351,-142 351,-178"/>
+<text text-anchor="middle" x="283" y="-156.5" font-family="DejaVu Sans,Arial,sans-serif" font-size="15.00" fill="#102f53">Fault classifier</text>
+</g>
+
+<g id="node8" class="node">
+<title>n7</title>
+<polygon fill="#e2effd" stroke="#3876ad" stroke-width="1.6" points="259.5,-101 116.5,-101 116.5,-65 259.5,-65 259.5,-101"/>
+<text text-anchor="middle" x="188" y="-79.5" font-family="DejaVu Sans,Arial,sans-serif" font-size="15.00" fill="#102f53">Live risk scores</text>
+</g>
+
+<g id="node9" class="node">
+<title>n8</title>
+<polygon fill="#d6f5eb" stroke="#198372" stroke-width="1.6" points="269.5,-36 106.5,-36 106.5,0 269.5,0 269.5,-36"/>
+<text text-anchor="middle" x="188" y="-14.5" font-family="DejaVu Sans,Arial,sans-serif" font-size="15.00" fill="#13483e">Operations queue</text>
+</g>
+</g>
+</svg>

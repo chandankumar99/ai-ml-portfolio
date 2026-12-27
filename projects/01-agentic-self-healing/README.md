@@ -17,29 +17,37 @@ Database incidents require time-consuming manual triage. A self-healing agent sh
 
 Designed alert-triggered AI-agent workflows for MySQL, PostgreSQL, MongoDB and Redis. MongoDB scenarios include service crashes, fatal errors and high connections. The enterprise work integrates MCP-based tooling, database commands, Linux diagnostics, conditional recovery checks and DBA escalation. Service-crash and diagnostic workflows have been tested in UAT.
 
-## Recovery decision
-
-```mermaid
-flowchart TD
-    A[Database alert] --> B{Target and state verified?}
-    B -->|No| C[Escalate to DBA]
-    B -->|Yes| D{Crash alert and service stopped?}
-    D -->|No| E[Record diagnostic evidence]
-    D -->|Yes| F{Storage healthy and action authorized?}
-    F -->|No| C
-    F -->|Yes| G[Simulate startup]
-    G --> H{Health check passed?}
-    H -->|No| C
-    H -->|Yes| I[Record recovery for review]
-```
-
 ## Reference architecture
 
-1. Monitoring alert
-2. Validate affected resource and alert type
-3. Collect structured database and OS evidence via approved tools
-4. Select diagnostic-only, recommendation, permitted recovery, or escalation
-5. Verify outcome and record incident audit
+[![Database self-healing reference architecture](architecture.svg)](architecture.svg)
+
+## End-to-end workflow
+
+Start only a verified, stopped service when the recovery policy permits it. Failed checks go to a DBA.
+
+[![Database self-healing workflow and decision paths](workflow.svg)](workflow.svg)
+
+<details>
+<summary>Read the workflow as text</summary>
+
+| From | Condition | Next step |
+| --- | --- | --- |
+| Alert | — | Verify target and service state |
+| Verify target and service state | — | State known? |
+| State known? | No | Escalate to DBA |
+| State known? | Yes | Stopped after a crash? |
+| Stopped after a crash? | No | Record evidence only |
+| Stopped after a crash? | Yes | Authorized and safe? |
+| Authorized and safe? | No | Escalate to DBA |
+| Authorized and safe? | Yes | Simulate startup |
+| Simulate startup | — | Healthy now? |
+| Healthy now? | No | Escalate to DBA |
+| Healthy now? | Yes | Log recovery |
+| Escalate to DBA | — | End |
+| Record evidence only | — | End |
+| Log recovery | — | End |
+
+</details>
 
 ## How the local demo works
 

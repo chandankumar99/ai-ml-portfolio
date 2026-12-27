@@ -19,11 +19,30 @@ Developed anomaly detection solutions for MongoDB and Neo4j using operational si
 
 ## Reference architecture
 
-1. Collect database and host telemetry
-2. Build comparable time-window features
-3. Learn baseline on historical normal behavior
-4. Generate anomaly scores
-5. Review alerts, drift and feedback
+[![Database anomaly detection reference architecture](architecture.svg)](architecture.svg)
+
+## End-to-end workflow
+
+A flagged window triggers investigation. Reviewers compare the alert with operational evidence before assigning a cause.
+
+[![Database anomaly detection workflow and decision paths](workflow.svg)](workflow.svg)
+
+<details>
+<summary>Read the workflow as text</summary>
+
+| From | Condition | Next step |
+| --- | --- | --- |
+| Start | — | Collect comparable time windows |
+| Collect comparable time windows | — | Fit baseline on normal history |
+| Fit baseline on normal history | — | Score new observations |
+| Score new observations | — | Anomalous? |
+| Anomalous? | Yes | Flag for investigation |
+| Anomalous? | No | Track normal activity |
+| Flag for investigation | — | Evaluate false alarms and drift |
+| Track normal activity | — | Evaluate false alarms and drift |
+| Evaluate false alarms and drift | — | End |
+
+</details>
 
 ## How the local demo works
 

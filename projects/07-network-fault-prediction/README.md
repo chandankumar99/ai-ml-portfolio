@@ -19,11 +19,31 @@ Built and deployed ML models for network fault prediction in enterprise ML engag
 
 ## Reference architecture
 
-1. Collect timestamped network telemetry
-2. Create pre-event features and future fault labels
-3. Train classifier with temporal splits
-4. Score risk and prioritize monitoring
-5. Evaluate drift and operational lead time
+[![Network fault prediction reference architecture](architecture.svg)](architecture.svg)
+
+## End-to-end workflow
+
+Only earlier measurements enter each prediction. Future fault labels are used for training and evaluation.
+
+[![Network fault prediction workflow and decision paths](workflow.svg)](workflow.svg)
+
+<details>
+<summary>Read the workflow as text</summary>
+
+| From | Condition | Next step |
+| --- | --- | --- |
+| Start | — | Build features before each event |
+| Build features before each event | — | Label the future fault window |
+| Label the future fault window | — | Split history chronologically |
+| Split history chronologically | — | Fit model and tune alert cutoff |
+| Fit model and tune alert cutoff | — | Score later telemetry |
+| Score later telemetry | — | High risk? |
+| High risk? | Yes | Prioritize investigation |
+| High risk? | No | Continue monitoring |
+| Prioritize investigation | — | End |
+| Continue monitoring | — | End |
+
+</details>
 
 ## How the local demo works
 

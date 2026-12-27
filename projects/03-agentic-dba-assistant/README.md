@@ -16,19 +16,35 @@ A DBA investigating connection pressure needs to know exactly what the answer me
 
 These values come from synthetic adapters. The output includes the tool name and the underlying measurement so the DBA can trace each answer.
 
-## How the agent selects a tool
+## Reference architecture
 
-```mermaid
-flowchart TD
-    A[DBA question and selected engine] --> B{Supported diagnostic?}
-    B -->|PostgreSQL| P[Session activity]
-    B -->|MongoDB| M[Connection statistics]
-    B -->|Redis| R[Connected clients]
-    B -->|Unsupported| X[Decline request]
-    P --> E[Return metric and source tool]
-    M --> E
-    R --> E
-```
+[![Database assistant reference architecture](architecture.svg)](architecture.svg)
+
+## End-to-end workflow
+
+The same interface dispatches each question to an engine-specific diagnostic. Unsupported requests stop before execution.
+
+[![Database assistant workflow and decision paths](workflow.svg)](workflow.svg)
+
+<details>
+<summary>Read the workflow as text</summary>
+
+| From | Condition | Next step |
+| --- | --- | --- |
+| Start | — | Identify database and intent |
+| Identify database and intent | — | Allowed tool? |
+| Allowed tool? | No | Decline request |
+| Allowed tool? | Yes | Select engine |
+| Select engine | PostgreSQL | Read active sessions |
+| Select engine | MongoDB | Read connections |
+| Select engine | Redis | Read client count |
+| Read active sessions | — | Report metric and source |
+| Read connections | — | Report metric and source |
+| Read client count | — | Report metric and source |
+| Report metric and source | — | End |
+| Decline request | — | End |
+
+</details>
 
 ## Try the read-only demo
 

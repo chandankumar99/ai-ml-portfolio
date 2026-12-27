@@ -1,0 +1,122 @@
+<svg width="518pt" height="457pt"
+ viewBox="0.00 0.00 517.50 457.12" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 439.12)">
+<title>Database anomaly detection architecture</title>
+<polygon fill="#f8fafc" stroke="transparent" points="-18,18 -18,-439.12 499.5,-439.12 499.5,18 -18,18"/>
+
+<g id="edge1" class="edge">
+<title>n0&#45;&gt;n3</title>
+<path fill="none" stroke="#506783" stroke-width="1.5" d="M126.78,-385.08C148.83,-376.95 175.32,-367.19 198.21,-358.76"/>
+<polygon fill="#506783" stroke="#506783" stroke-width="1.5" points="199.14,-361.18 205.19,-356.19 197.35,-356.32 199.14,-361.18"/>
+</g>
+
+<g id="edge2" class="edge">
+<title>n1&#45;&gt;n3</title>
+<path fill="none" stroke="#506783" stroke-width="1.5" d="M251.5,-384.91C251.5,-378.38 251.5,-370.82 251.5,-363.74"/>
+<polygon fill="#506783" stroke="#506783" stroke-width="1.5" points="254.09,-363.72 251.5,-356.32 248.91,-363.72 254.09,-363.72"/>
+</g>
+
+<g id="edge3" class="edge">
+<title>n2&#45;&gt;n3</title>
+<path fill="none" stroke="#506783" stroke-width="1.5" d="M368.2,-385.08C347.75,-377.02 323.21,-367.36 301.92,-358.98"/>
+<polygon fill="#506783" stroke="#506783" stroke-width="1.5" points="302.67,-356.49 294.83,-356.19 300.77,-361.31 302.67,-356.49"/>
+</g>
+
+<g id="edge4" class="edge">
+<title>n3&#45;&gt;n4</title>
+<path fill="none" stroke="#506783" stroke-width="1.5" d="M238.56,-319.93C231,-309.88 221.25,-296.92 212.51,-285.31"/>
+<polygon fill="#506783" stroke="#506783" stroke-width="1.5" points="214.57,-283.74 208.05,-279.38 210.43,-286.85 214.57,-283.74"/>
+<text text-anchor="middle" x="247" y="-296.52" font-family="DejaVu Sans,Arial,sans-serif" font-size="12.00" fill="#334155">history</text>
+</g>
+
+<g id="edge7" class="edge">
+<title>n3&#45;&gt;n6</title>
+<path fill="none" stroke="#506783" stroke-width="1.5" d="M265.33,-320.07C273.2,-309.11 282.13,-294.16 285.5,-279.12 297.66,-224.85 303.72,-207.2 287.5,-154 283.69,-141.5 276.19,-129.26 268.77,-119.27"/>
+<polygon fill="#506783" stroke="#506783" stroke-width="1.5" points="270.77,-117.62 264.2,-113.35 266.68,-120.79 270.77,-117.62"/>
+<text text-anchor="middle" x="319" y="-207.4" font-family="DejaVu Sans,Arial,sans-serif" font-size="12.00" fill="#334155">current</text>
+</g>
+
+<g id="edge5" class="edge">
+<title>n4&#45;&gt;n5</title>
+<path fill="none" stroke="#506783" stroke-width="1.5" d="M188.76,-230.62C188,-220.33 187.11,-208.25 186.34,-197.82"/>
+<polygon fill="#506783" stroke="#506783" stroke-width="1.5" points="188.9,-197.4 185.77,-190.21 183.74,-197.78 188.9,-197.4"/>
+<text text-anchor="middle" x="202.5" y="-207.4" font-family="DejaVu Sans,Arial,sans-serif" font-size="12.00" fill="#334155">train</text>
+</g>
+
+<g id="edge6" class="edge">
+<title>n5&#45;&gt;n6</title>
+<path fill="none" stroke="#506783" stroke-width="1.5" d="M199.02,-153.98C207.88,-143.6 219.31,-130.2 228.96,-118.9"/>
+<polygon fill="#506783" stroke="#506783" stroke-width="1.5" points="230.98,-120.52 233.81,-113.21 227.04,-117.16 230.98,-120.52"/>
+<text text-anchor="middle" x="239.5" y="-130.4" font-family="DejaVu Sans,Arial,sans-serif" font-size="12.00" fill="#334155">model</text>
+</g>
+
+<g id="edge8" class="edge">
+<title>n6&#45;&gt;n7</title>
+<path fill="none" stroke="#506783" stroke-width="1.5" d="M230.8,-76.98C219.91,-66.51 205.82,-52.96 194,-41.59"/>
+<polygon fill="#506783" stroke="#506783" stroke-width="1.5" points="195.53,-39.47 188.4,-36.21 191.94,-43.21 195.53,-39.47"/>
+<text text-anchor="middle" x="229" y="-53.4" font-family="DejaVu Sans,Arial,sans-serif" font-size="12.00" fill="#334155">flags</text>
+</g>
+
+<g id="edge9" class="edge">
+<title>n6&#45;&gt;n8</title>
+<path fill="none" stroke="#506783" stroke-width="1.5" d="M266.2,-76.98C277.09,-66.51 291.18,-52.96 303,-41.59"/>
+<polygon fill="#506783" stroke="#506783" stroke-width="1.5" points="305.06,-43.21 308.6,-36.21 301.47,-39.47 305.06,-43.21"/>
+<text text-anchor="middle" x="312" y="-53.4" font-family="DejaVu Sans,Arial,sans-serif" font-size="12.00" fill="#334155">scores</text>
+</g>
+
+<g id="node1" class="node">
+<title>n0</title>
+<polygon fill="#e2effd" stroke="#3876ad" stroke-width="1.6" points="161,-421.12 0,-421.12 0,-385.12 161,-385.12 161,-421.12"/>
+<text text-anchor="middle" x="80.5" y="-399.62" font-family="DejaVu Sans,Arial,sans-serif" font-size="15.00" fill="#102f53">MongoDB metrics</text>
+</g>
+
+<g id="node2" class="node">
+<title>n1</title>
+<polygon fill="#e2effd" stroke="#3876ad" stroke-width="1.6" points="317.5,-421.12 185.5,-421.12 185.5,-385.12 317.5,-385.12 317.5,-421.12"/>
+<text text-anchor="middle" x="251.5" y="-399.62" font-family="DejaVu Sans,Arial,sans-serif" font-size="15.00" fill="#102f53">Neo4j metrics</text>
+</g>
+
+<g id="node3" class="node">
+<title>n2</title>
+<polygon fill="#e2effd" stroke="#3876ad" stroke-width="1.6" points="481.5,-421.12 341.5,-421.12 341.5,-385.12 481.5,-385.12 481.5,-421.12"/>
+<text text-anchor="middle" x="411.5" y="-399.62" font-family="DejaVu Sans,Arial,sans-serif" font-size="15.00" fill="#102f53">Host telemetry</text>
+</g>
+
+<g id="node4" class="node">
+<title>n3</title>
+<polygon fill="#e2effd" stroke="#3876ad" stroke-width="1.6" points="338,-356.12 165,-356.12 165,-320.12 338,-320.12 338,-356.12"/>
+<text text-anchor="middle" x="251.5" y="-334.62" font-family="DejaVu Sans,Arial,sans-serif" font-size="15.00" fill="#102f53">Windowed features</text>
+</g>
+
+<g id="node5" class="node">
+<title>n4</title>
+<path fill="#eee9ff" stroke="#7651aa" stroke-width="1.6" d="M274,-274.8C274,-277.22 236.57,-279.19 190.5,-279.19 144.43,-279.19 107,-277.22 107,-274.8 107,-274.8 107,-235.32 107,-235.32 107,-232.9 144.43,-230.94 190.5,-230.94 236.57,-230.94 274,-232.9 274,-235.32 274,-235.32 274,-274.8 274,-274.8"/>
+<path fill="none" stroke="#7651aa" stroke-width="1.6" d="M274,-274.8C274,-272.38 236.57,-270.41 190.5,-270.41 144.43,-270.41 107,-272.38 107,-274.8"/>
+<text text-anchor="middle" x="190.5" y="-251.56" font-family="DejaVu Sans,Arial,sans-serif" font-size="15.00" fill="#3e2466">Historical baseline</text>
+</g>
+
+<g id="node6" class="node">
+<title>n5</title>
+<polygon fill="#e2effd" stroke="#3876ad" stroke-width="1.6" points="275.5,-190 93.5,-190 93.5,-154 275.5,-154 275.5,-190"/>
+<text text-anchor="middle" x="184.5" y="-168.5" font-family="DejaVu Sans,Arial,sans-serif" font-size="15.00" fill="#102f53">Unsupervised model</text>
+</g>
+
+<g id="node7" class="node">
+<title>n6</title>
+<polygon fill="#e2effd" stroke="#3876ad" stroke-width="1.6" points="325.5,-113 171.5,-113 171.5,-77 325.5,-77 325.5,-113"/>
+<text text-anchor="middle" x="248.5" y="-91.5" font-family="DejaVu Sans,Arial,sans-serif" font-size="15.00" fill="#102f53">Anomaly scoring</text>
+</g>
+
+<g id="node8" class="node">
+<title>n7</title>
+<polygon fill="#d6f5eb" stroke="#198372" stroke-width="1.6" points="228,-36 113,-36 113,0 228,0 228,-36"/>
+<text text-anchor="middle" x="170.5" y="-14.5" font-family="DejaVu Sans,Arial,sans-serif" font-size="15.00" fill="#13483e">DBA review</text>
+</g>
+
+<g id="node9" class="node">
+<title>n8</title>
+<polygon fill="#d6f5eb" stroke="#198372" stroke-width="1.6" points="401,-36 252,-36 252,0 401,0 401,-36"/>
+<text text-anchor="middle" x="326.5" y="-14.5" font-family="DejaVu Sans,Arial,sans-serif" font-size="15.00" fill="#13483e">Drift monitoring</text>
+</g>
+</g>
+</svg>

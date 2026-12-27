@@ -39,24 +39,24 @@ The local experiment forecasts one month ahead using 120 months of simulated sal
 
 ### AI for database operations
 
-| Case study | Design question | Python |
-| --- | --- | --- |
-| [Self-healing for databases](projects/01-agentic-self-healing/) | When should an agent leave a service alone? | [Code](projects/01-agentic-self-healing/demo.py) |
-| [AnythingLLM Excel analytics](projects/02-rag-alert-intelligence/) | When does a question need a count instead of a search? | [Code](projects/02-rag-alert-intelligence/demo.py) |
-| [AnythingLLM database agents](projects/03-agentic-dba-assistant/) | How can one assistant respect different database capabilities? | [Code](projects/03-agentic-dba-assistant/demo.py) |
-| [Database anomaly detection](projects/04-database-anomaly-detection/) | Which combinations of metrics merit an investigation? | [Code](projects/04-database-anomaly-detection/demo.py) |
-| [Incident timeline and RCA](projects/05-ai-assisted-rca/) | What happened before a database went offline? | [Code](projects/05-ai-assisted-rca/demo.py) |
+| Case study | Design question | Diagrams | Python |
+| --- | --- | --- | --- |
+| [Self-healing for databases](projects/01-agentic-self-healing/) | When should an agent leave a service alone? | [Architecture](projects/01-agentic-self-healing/architecture.svg) · [Workflow](projects/01-agentic-self-healing/workflow.svg) | [Code](projects/01-agentic-self-healing/demo.py) |
+| [AnythingLLM Excel analytics](projects/02-rag-alert-intelligence/) | When does a question need a count instead of a search? | [Architecture](projects/02-rag-alert-intelligence/architecture.svg) · [Workflow](projects/02-rag-alert-intelligence/workflow.svg) | [Code](projects/02-rag-alert-intelligence/demo.py) |
+| [AnythingLLM database agents](projects/03-agentic-dba-assistant/) | How can one assistant respect different database capabilities? | [Architecture](projects/03-agentic-dba-assistant/architecture.svg) · [Workflow](projects/03-agentic-dba-assistant/workflow.svg) | [Code](projects/03-agentic-dba-assistant/demo.py) |
+| [Database anomaly detection](projects/04-database-anomaly-detection/) | Which combinations of metrics merit an investigation? | [Architecture](projects/04-database-anomaly-detection/architecture.svg) · [Workflow](projects/04-database-anomaly-detection/workflow.svg) | [Code](projects/04-database-anomaly-detection/demo.py) |
+| [Incident timeline and RCA](projects/05-ai-assisted-rca/) | What happened before a database went offline? | [Architecture](projects/05-ai-assisted-rca/architecture.svg) · [Workflow](projects/05-ai-assisted-rca/workflow.svg) | [Code](projects/05-ai-assisted-rca/demo.py) |
 
 ### Applied ML and analytics
 
-| Case study | Design question | Python |
-| --- | --- | --- |
-| [Mule account risk detection](projects/06-mule-account-detection/) | Which accounts should a human analyst review first? | [Code](projects/06-mule-account-detection/demo.py) |
-| [Telecom fault prediction](projects/07-network-fault-prediction/) | How many faults can a team catch within an alert budget? | [Code](projects/07-network-fault-prediction/demo.py) |
-| [Automotive demand forecasting](projects/08-demand-forecasting/) | Does a forecast beat last year’s demand? | [Code](projects/08-demand-forecasting/demo.py) |
-| [Customer churn prediction](projects/09-customer-churn-prediction/) | Who is most likely to leave a telecom service? | [Code](projects/09-customer-churn-prediction/demo.py) |
-| [Automated model selection](projects/10-heatwave-automl/) | Which model performs best on unseen examples? | [Code](projects/10-heatwave-automl/demo.py) |
-| [Natural-language analytics](projects/11-heatwave-genai/) | How can users ask questions without submitting SQL? | [Code](projects/11-heatwave-genai/demo.py) |
+| Case study | Design question | Diagrams | Python |
+| --- | --- | --- | --- |
+| [Mule account risk detection](projects/06-mule-account-detection/) | Which accounts should a human analyst review first? | [Architecture](projects/06-mule-account-detection/architecture.svg) · [Workflow](projects/06-mule-account-detection/workflow.svg) | [Code](projects/06-mule-account-detection/demo.py) |
+| [Telecom fault prediction](projects/07-network-fault-prediction/) | How many faults can a team catch within an alert budget? | [Architecture](projects/07-network-fault-prediction/architecture.svg) · [Workflow](projects/07-network-fault-prediction/workflow.svg) | [Code](projects/07-network-fault-prediction/demo.py) |
+| [Automotive demand forecasting](projects/08-demand-forecasting/) | Does a forecast beat last year’s demand? | [Architecture](projects/08-demand-forecasting/architecture.svg) · [Workflow](projects/08-demand-forecasting/workflow.svg) | [Code](projects/08-demand-forecasting/demo.py) |
+| [Customer churn prediction](projects/09-customer-churn-prediction/) | Who is most likely to leave a telecom service? | [Architecture](projects/09-customer-churn-prediction/architecture.svg) · [Workflow](projects/09-customer-churn-prediction/workflow.svg) | [Code](projects/09-customer-churn-prediction/demo.py) |
+| [Automated model selection](projects/10-heatwave-automl/) | Which model performs best on unseen examples? | [Architecture](projects/10-heatwave-automl/architecture.svg) · [Workflow](projects/10-heatwave-automl/workflow.svg) | [Code](projects/10-heatwave-automl/demo.py) |
+| [Natural-language analytics](projects/11-heatwave-genai/) | How can users ask questions without submitting SQL? | [Architecture](projects/11-heatwave-genai/architecture.svg) · [Workflow](projects/11-heatwave-genai/workflow.svg) | [Code](projects/11-heatwave-genai/demo.py) |
 
 ## Run locally
 

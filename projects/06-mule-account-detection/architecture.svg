@@ -1,0 +1,127 @@
+<svg width="503pt" height="498pt"
+ viewBox="0.00 0.00 502.50 498.25" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 480.25)">
+<title>Mule account risk detection architecture</title>
+<polygon fill="#f8fafc" stroke="transparent" points="-18,18 -18,-480.25 484.5,-480.25 484.5,18 -18,18"/>
+
+<g id="edge1" class="edge">
+<title>n0&#45;&gt;n2</title>
+<path fill="none" stroke="#506783" stroke-width="1.5" d="M103.55,-414C113.82,-406.21 125.22,-397.56 135.33,-389.88"/>
+<polygon fill="#506783" stroke="#506783" stroke-width="1.5" points="137.11,-391.78 141.44,-385.25 133.98,-387.66 137.11,-391.78"/>
+</g>
+
+<g id="edge2" class="edge">
+<title>n1&#45;&gt;n2</title>
+<path fill="none" stroke="#506783" stroke-width="1.5" d="M224.45,-414C214.18,-406.21 202.78,-397.56 192.67,-389.88"/>
+<polygon fill="#506783" stroke="#506783" stroke-width="1.5" points="194.02,-387.66 186.56,-385.25 190.89,-391.78 194.02,-387.66"/>
+</g>
+
+<g id="edge3" class="edge">
+<title>n2&#45;&gt;n4</title>
+<path fill="none" stroke="#506783" stroke-width="1.5" d="M205.03,-349.05C224.35,-341.02 247.79,-331.27 269.12,-322.39"/>
+<polygon fill="#506783" stroke="#506783" stroke-width="1.5" points="270.13,-324.78 275.97,-319.54 268.14,-319.99 270.13,-324.78"/>
+</g>
+
+<g id="edge8" class="edge">
+<title>n2&#45;&gt;n7</title>
+<path fill="none" stroke="#506783" stroke-width="1.5" d="M164,-349.1C164,-335.12 164,-314.81 164,-297.06 164,-297.06 164,-297.06 164,-159 164,-137.96 178.63,-119.54 193.56,-106.22"/>
+<polygon fill="#506783" stroke="#506783" stroke-width="1.5" points="195.52,-107.96 199.48,-101.19 192.17,-104.01 195.52,-107.96"/>
+<text text-anchor="middle" x="192" y="-221.9" font-family="DejaVu Sans,Arial,sans-serif" font-size="12.00" fill="#334155">new data</text>
+</g>
+
+<g id="edge4" class="edge">
+<title>n3&#45;&gt;n4</title>
+<path fill="none" stroke="#506783" stroke-width="1.5" d="M345.06,-349.05C343.16,-342.52 340.95,-334.86 338.8,-327.46"/>
+<polygon fill="#506783" stroke="#506783" stroke-width="1.5" points="341.24,-326.58 336.7,-320.19 336.27,-328.02 341.24,-326.58"/>
+</g>
+
+<g id="edge5" class="edge">
+<title>n4&#45;&gt;n5</title>
+<path fill="none" stroke="#506783" stroke-width="1.5" d="M330,-271.68C330,-264.93 330,-257.54 330,-250.72"/>
+<polygon fill="#506783" stroke="#506783" stroke-width="1.5" points="332.59,-250.43 330,-243.03 327.41,-250.43 332.59,-250.43"/>
+</g>
+
+<g id="edge6" class="edge">
+<title>n5&#45;&gt;n6</title>
+<path fill="none" stroke="#506783" stroke-width="1.5" d="M342.84,-206.78C348.02,-199.84 354.08,-191.72 359.65,-184.26"/>
+<polygon fill="#506783" stroke="#506783" stroke-width="1.5" points="361.82,-185.67 364.17,-178.19 357.67,-182.58 361.82,-185.67"/>
+</g>
+
+<g id="edge7" class="edge">
+<title>n5&#45;&gt;n7</title>
+<path fill="none" stroke="#506783" stroke-width="1.5" d="M274.49,-206.83C260.58,-199.98 247.06,-190.62 238,-178 223.67,-158.03 221.63,-129.41 222.42,-109"/>
+<polygon fill="#506783" stroke="#506783" stroke-width="1.5" points="225.02,-108.89 222.86,-101.35 219.85,-108.59 225.02,-108.89"/>
+<text text-anchor="middle" x="257" y="-156.9" font-family="DejaVu Sans,Arial,sans-serif" font-size="12.00" fill="#334155">model</text>
+</g>
+
+<g id="edge9" class="edge">
+<title>n6&#45;&gt;n7</title>
+<path fill="none" stroke="#506783" stroke-width="1.5" d="M342.51,-141.98C319.95,-130.85 290.35,-116.24 266.5,-104.48"/>
+<polygon fill="#506783" stroke="#506783" stroke-width="1.5" points="267.4,-102.03 259.62,-101.08 265.11,-106.68 267.4,-102.03"/>
+<text text-anchor="middle" x="327.5" y="-118.4" font-family="DejaVu Sans,Arial,sans-serif" font-size="12.00" fill="#334155">cutoff</text>
+</g>
+
+<g id="edge10" class="edge">
+<title>n7&#45;&gt;n8</title>
+<path fill="none" stroke="#506783" stroke-width="1.5" d="M225,-64.78C225,-58.26 225,-50.69 225,-43.61"/>
+<polygon fill="#506783" stroke="#506783" stroke-width="1.5" points="227.59,-43.59 225,-36.19 222.41,-43.59 227.59,-43.59"/>
+</g>
+
+<g id="node1" class="node">
+<title>n0</title>
+<path fill="#eee9ff" stroke="#7651aa" stroke-width="1.6" d="M146,-457.93C146,-460.35 113.28,-462.31 73,-462.31 32.72,-462.31 0,-460.35 0,-457.93 0,-457.93 0,-418.45 0,-418.45 0,-416.03 32.72,-414.06 73,-414.06 113.28,-414.06 146,-416.03 146,-418.45 146,-418.45 146,-457.93 146,-457.93"/>
+<path fill="none" stroke="#7651aa" stroke-width="1.6" d="M146,-457.93C146,-455.51 113.28,-453.54 73,-453.54 32.72,-453.54 0,-455.51 0,-457.93"/>
+<text text-anchor="middle" x="73" y="-434.69" font-family="DejaVu Sans,Arial,sans-serif" font-size="15.00" fill="#3e2466">Account history</text>
+</g>
+
+<g id="node2" class="node">
+<title>n1</title>
+<path fill="#eee9ff" stroke="#7651aa" stroke-width="1.6" d="M340,-457.93C340,-460.35 301.9,-462.31 255,-462.31 208.1,-462.31 170,-460.35 170,-457.93 170,-457.93 170,-418.45 170,-418.45 170,-416.03 208.1,-414.06 255,-414.06 301.9,-414.06 340,-416.03 340,-418.45 340,-418.45 340,-457.93 340,-457.93"/>
+<path fill="none" stroke="#7651aa" stroke-width="1.6" d="M340,-457.93C340,-455.51 301.9,-453.54 255,-453.54 208.1,-453.54 170,-455.51 170,-457.93"/>
+<text text-anchor="middle" x="255" y="-434.69" font-family="DejaVu Sans,Arial,sans-serif" font-size="15.00" fill="#3e2466">Transaction history</text>
+</g>
+
+<g id="node3" class="node">
+<title>n2</title>
+<polygon fill="#e2effd" stroke="#3876ad" stroke-width="1.6" points="251.5,-385.12 76.5,-385.12 76.5,-349.12 251.5,-349.12 251.5,-385.12"/>
+<text text-anchor="middle" x="164" y="-363.62" font-family="DejaVu Sans,Arial,sans-serif" font-size="15.00" fill="#102f53">Behavioral features</text>
+</g>
+
+<g id="node4" class="node">
+<title>n3</title>
+<polygon fill="#d6f5eb" stroke="#198372" stroke-width="1.6" points="424.5,-385.12 275.5,-385.12 275.5,-349.12 424.5,-349.12 424.5,-385.12"/>
+<text text-anchor="middle" x="350" y="-363.62" font-family="DejaVu Sans,Arial,sans-serif" font-size="15.00" fill="#13483e">Reviewed labels</text>
+</g>
+
+<g id="node5" class="node">
+<title>n4</title>
+<path fill="#eee9ff" stroke="#7651aa" stroke-width="1.6" d="M404.5,-315.8C404.5,-318.22 371.11,-320.19 330,-320.19 288.89,-320.19 255.5,-318.22 255.5,-315.8 255.5,-315.8 255.5,-276.32 255.5,-276.32 255.5,-273.9 288.89,-271.94 330,-271.94 371.11,-271.94 404.5,-273.9 404.5,-276.32 404.5,-276.32 404.5,-315.8 404.5,-315.8"/>
+<path fill="none" stroke="#7651aa" stroke-width="1.6" d="M404.5,-315.8C404.5,-313.38 371.11,-311.41 330,-311.41 288.89,-311.41 255.5,-313.38 255.5,-315.8"/>
+<text text-anchor="middle" x="330" y="-292.56" font-family="DejaVu Sans,Arial,sans-serif" font-size="15.00" fill="#3e2466">Training dataset</text>
+</g>
+
+<g id="node6" class="node">
+<title>n5</title>
+<polygon fill="#e2effd" stroke="#3876ad" stroke-width="1.6" points="395.5,-243 264.5,-243 264.5,-207 395.5,-207 395.5,-243"/>
+<text text-anchor="middle" x="330" y="-221.5" font-family="DejaVu Sans,Arial,sans-serif" font-size="15.00" fill="#102f53">Risk classifier</text>
+</g>
+
+<g id="node7" class="node">
+<title>n6</title>
+<polygon fill="#e2effd" stroke="#3876ad" stroke-width="1.6" points="466.5,-178 287.5,-178 287.5,-142 466.5,-142 466.5,-178"/>
+<text text-anchor="middle" x="377" y="-156.5" font-family="DejaVu Sans,Arial,sans-serif" font-size="15.00" fill="#102f53">Validation threshold</text>
+</g>
+
+<g id="node8" class="node">
+<title>n7</title>
+<polygon fill="#e2effd" stroke="#3876ad" stroke-width="1.6" points="299.5,-101 150.5,-101 150.5,-65 299.5,-65 299.5,-101"/>
+<text text-anchor="middle" x="225" y="-79.5" font-family="DejaVu Sans,Arial,sans-serif" font-size="15.00" fill="#102f53">Account scoring</text>
+</g>
+
+<g id="node9" class="node">
+<title>n8</title>
+<polygon fill="#d6f5eb" stroke="#198372" stroke-width="1.6" points="293.5,-36 156.5,-36 156.5,0 293.5,0 293.5,-36"/>
+<text text-anchor="middle" x="225" y="-14.5" font-family="DejaVu Sans,Arial,sans-serif" font-size="15.00" fill="#13483e">Analyst queue</text>
+</g>
+</g>
+</svg>

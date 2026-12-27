@@ -1,0 +1,132 @@
+<svg width="362pt" height="623pt"
+ viewBox="0.00 0.00 361.50 623.12" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 605.12)">
+<title>Database self-healing architecture</title>
+<polygon fill="#f8fafc" stroke="transparent" points="-18,18 -18,-605.12 343.5,-605.12 343.5,18 -18,18"/>
+
+<g id="edge1" class="edge">
+<title>n0&#45;&gt;n1</title>
+<path fill="none" stroke="#506783" stroke-width="1.5" d="M163.5,-551.11C163.5,-541.3 163.5,-528.8 163.5,-517.91"/>
+<polygon fill="#506783" stroke="#506783" stroke-width="1.5" points="166.09,-517.74 163.5,-510.34 160.91,-517.74 166.09,-517.74"/>
+<text text-anchor="middle" x="177.5" y="-527.52" font-family="DejaVu Sans,Arial,sans-serif" font-size="12.00" fill="#334155">alert</text>
+</g>
+
+<g id="edge2" class="edge">
+<title>n1&#45;&gt;n2</title>
+<path fill="none" stroke="#506783" stroke-width="1.5" d="M163.5,-474.11C163.5,-464.3 163.5,-451.8 163.5,-440.91"/>
+<polygon fill="#506783" stroke="#506783" stroke-width="1.5" points="166.09,-440.74 163.5,-433.34 160.91,-440.74 166.09,-440.74"/>
+<text text-anchor="middle" x="185" y="-450.52" font-family="DejaVu Sans,Arial,sans-serif" font-size="12.00" fill="#334155">inspect</text>
+</g>
+
+<g id="edge3" class="edge">
+<title>n2&#45;&gt;n3</title>
+<path fill="none" stroke="#506783" stroke-width="1.5" d="M163.5,-397.11C163.5,-387.3 163.5,-374.8 163.5,-363.91"/>
+<polygon fill="#506783" stroke="#506783" stroke-width="1.5" points="166.09,-363.74 163.5,-356.34 160.91,-363.74 166.09,-363.74"/>
+<text text-anchor="middle" x="181" y="-373.52" font-family="DejaVu Sans,Arial,sans-serif" font-size="12.00" fill="#334155">probe</text>
+</g>
+
+<g id="edge4" class="edge">
+<title>n3&#45;&gt;n4</title>
+<path fill="none" stroke="#506783" stroke-width="1.5" d="M163.5,-320.11C163.5,-310.3 163.5,-297.8 163.5,-286.91"/>
+<polygon fill="#506783" stroke="#506783" stroke-width="1.5" points="166.09,-286.74 163.5,-279.34 160.91,-286.74 166.09,-286.74"/>
+<text text-anchor="middle" x="191" y="-296.52" font-family="DejaVu Sans,Arial,sans-serif" font-size="12.00" fill="#334155">evidence</text>
+</g>
+
+<g id="edge5" class="edge">
+<title>n4&#45;&gt;n5</title>
+<path fill="none" stroke="#506783" stroke-width="1.5" d="M163.5,-243.11C163.5,-233.3 163.5,-220.8 163.5,-209.91"/>
+<polygon fill="#506783" stroke="#506783" stroke-width="1.5" points="166.09,-209.74 163.5,-202.34 160.91,-209.74 166.09,-209.74"/>
+<text text-anchor="middle" x="195.5" y="-219.53" font-family="DejaVu Sans,Arial,sans-serif" font-size="12.00" fill="#334155">authorized</text>
+</g>
+
+<g id="edge8" class="edge">
+<title>n4&#45;&gt;n7</title>
+<path fill="none" stroke="#506783" stroke-width="1.5" d="M115.7,-242.89C97.56,-233.74 78.81,-220.49 68.5,-202.12 42.87,-156.44 52.68,-93.14 62.12,-55.9"/>
+<polygon fill="#506783" stroke="#506783" stroke-width="1.5" points="64.72,-56.18 64.11,-48.37 59.71,-54.86 64.72,-56.18"/>
+<text text-anchor="middle" x="87" y="-142.53" font-family="DejaVu Sans,Arial,sans-serif" font-size="12.00" fill="#334155">diagnostics</text>
+</g>
+
+<g id="edge9" class="edge">
+<title>n4&#45;&gt;n8</title>
+<path fill="none" stroke="#506783" stroke-width="1.5" d="M215.94,-243.11C233.79,-234.17 251.1,-221.02 258.5,-202.12 278.61,-150.8 262.41,-84.97 250.76,-49.81"/>
+<polygon fill="#506783" stroke="#506783" stroke-width="1.5" points="253.06,-48.54 248.21,-42.38 248.16,-50.22 253.06,-48.54"/>
+<text text-anchor="middle" x="296.5" y="-142.53" font-family="DejaVu Sans,Arial,sans-serif" font-size="12.00" fill="#334155">uncertain</text>
+</g>
+
+<g id="edge6" class="edge">
+<title>n5&#45;&gt;n6</title>
+<path fill="none" stroke="#506783" stroke-width="1.5" d="M163.5,-166.11C163.5,-156.3 163.5,-143.8 163.5,-132.91"/>
+<polygon fill="#506783" stroke="#506783" stroke-width="1.5" points="166.09,-132.74 163.5,-125.34 160.91,-132.74 166.09,-132.74"/>
+<text text-anchor="middle" x="180.5" y="-142.53" font-family="DejaVu Sans,Arial,sans-serif" font-size="12.00" fill="#334155">verify</text>
+</g>
+
+<g id="edge7" class="edge">
+<title>n6&#45;&gt;n7</title>
+<path fill="none" stroke="#506783" stroke-width="1.5" d="M143.99,-88.93C132.27,-78.6 117.06,-65.21 103.61,-53.35"/>
+<polygon fill="#506783" stroke="#506783" stroke-width="1.5" points="105.23,-51.33 97.96,-48.38 101.8,-55.22 105.23,-51.33"/>
+<text text-anchor="middle" x="153.5" y="-65.53" font-family="DejaVu Sans,Arial,sans-serif" font-size="12.00" fill="#334155">outcome</text>
+</g>
+
+<g id="edge10" class="edge">
+<title>n6&#45;&gt;n8</title>
+<path fill="none" stroke="#506783" stroke-width="1.5" d="M180.04,-88.93C191.62,-76.9 207.22,-60.69 219.8,-47.62"/>
+<polygon fill="#506783" stroke="#506783" stroke-width="1.5" points="221.72,-49.36 224.98,-42.23 217.98,-45.77 221.72,-49.36"/>
+<text text-anchor="middle" x="221.5" y="-65.53" font-family="DejaVu Sans,Arial,sans-serif" font-size="12.00" fill="#334155">failed</text>
+</g>
+
+<g id="node1" class="node">
+<title>n0</title>
+<polygon fill="#e2effd" stroke="#3876ad" stroke-width="1.6" points="247,-587.12 80,-587.12 80,-551.12 247,-551.12 247,-587.12"/>
+<text text-anchor="middle" x="163.5" y="-565.62" font-family="DejaVu Sans,Arial,sans-serif" font-size="15.00" fill="#102f53">Monitoring system</text>
+</g>
+
+<g id="node2" class="node">
+<title>n1</title>
+<polygon fill="#e2effd" stroke="#3876ad" stroke-width="1.6" points="209.5,-510.12 117.5,-510.12 117.5,-474.12 209.5,-474.12 209.5,-510.12"/>
+<text text-anchor="middle" x="163.5" y="-488.62" font-family="DejaVu Sans,Arial,sans-serif" font-size="15.00" fill="#102f53">AI agent</text>
+</g>
+
+<g id="node3" class="node">
+<title>n2</title>
+<polygon fill="#e2effd" stroke="#3876ad" stroke-width="1.6" points="255.5,-433.12 71.5,-433.12 71.5,-397.12 255.5,-397.12 255.5,-433.12"/>
+<text text-anchor="middle" x="163.5" y="-411.62" font-family="DejaVu Sans,Arial,sans-serif" font-size="15.00" fill="#102f53">MCP diagnostic tools</text>
+</g>
+
+<g id="node4" class="node">
+<title>n3</title>
+<polygon fill="#e2effd" stroke="#3876ad" stroke-width="1.6" points="248,-356.12 79,-356.12 79,-320.12 248,-320.12 248,-356.12"/>
+<text text-anchor="middle" x="163.5" y="-334.62" font-family="DejaVu Sans,Arial,sans-serif" font-size="15.00" fill="#102f53">Database and host</text>
+</g>
+
+<g id="node5" class="node">
+<title>n4</title>
+<polygon fill="#e2effd" stroke="#3876ad" stroke-width="1.6" points="237,-279.12 90,-279.12 90,-243.12 237,-243.12 237,-279.12"/>
+<text text-anchor="middle" x="163.5" y="-257.62" font-family="DejaVu Sans,Arial,sans-serif" font-size="15.00" fill="#102f53">Recovery policy</text>
+</g>
+
+<g id="node6" class="node">
+<title>n5</title>
+<polygon fill="#e2effd" stroke="#3876ad" stroke-width="1.6" points="247,-202.12 80,-202.12 80,-166.12 247,-166.12 247,-202.12"/>
+<text text-anchor="middle" x="163.5" y="-180.62" font-family="DejaVu Sans,Arial,sans-serif" font-size="15.00" fill="#102f53">Recovery executor</text>
+</g>
+
+<g id="node7" class="node">
+<title>n6</title>
+<polygon fill="#e2effd" stroke="#3876ad" stroke-width="1.6" points="230.5,-125.12 96.5,-125.12 96.5,-89.12 230.5,-89.12 230.5,-125.12"/>
+<text text-anchor="middle" x="163.5" y="-103.62" font-family="DejaVu Sans,Arial,sans-serif" font-size="15.00" fill="#102f53">Health checks</text>
+</g>
+
+<g id="node8" class="node">
+<title>n7</title>
+<path fill="#eee9ff" stroke="#7651aa" stroke-width="1.6" d="M143,-43.8C143,-46.22 110.95,-48.19 71.5,-48.19 32.05,-48.19 0,-46.22 0,-43.8 0,-43.8 0,-4.32 0,-4.32 0,-1.9 32.05,0.06 71.5,0.06 110.95,0.06 143,-1.9 143,-4.32 143,-4.32 143,-43.8 143,-43.8"/>
+<path fill="none" stroke="#7651aa" stroke-width="1.6" d="M143,-43.8C143,-41.38 110.95,-39.41 71.5,-39.41 32.05,-39.41 0,-41.38 0,-43.8"/>
+<text text-anchor="middle" x="71.5" y="-20.56" font-family="DejaVu Sans,Arial,sans-serif" font-size="15.00" fill="#3e2466">Incident record</text>
+</g>
+
+<g id="node9" class="node">
+<title>n8</title>
+<polygon fill="#d6f5eb" stroke="#198372" stroke-width="1.6" points="299,-42.06 184,-42.06 184,-6.06 299,-6.06 299,-42.06"/>
+<text text-anchor="middle" x="241.5" y="-20.56" font-family="DejaVu Sans,Arial,sans-serif" font-size="15.00" fill="#13483e">DBA review</text>
+</g>
+</g>
+</svg>

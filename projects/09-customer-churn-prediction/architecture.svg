@@ -1,0 +1,117 @@
+<svg width="432pt" height="486pt"
+ viewBox="0.00 0.00 432.00 486.12" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 468.12)">
+<title>Customer churn prediction architecture</title>
+<polygon fill="#f8fafc" stroke="transparent" points="-18,18 -18,-468.12 414,-468.12 414,18 -18,18"/>
+
+<g id="edge1" class="edge">
+<title>n0&#45;&gt;n2</title>
+<path fill="none" stroke="#506783" stroke-width="1.5" d="M107.95,-401.68C117.75,-393.9 128.61,-385.28 138.24,-377.64"/>
+<polygon fill="#506783" stroke="#506783" stroke-width="1.5" points="139.86,-379.66 144.05,-373.03 136.64,-375.6 139.86,-379.66"/>
+</g>
+
+<g id="edge2" class="edge">
+<title>n1&#45;&gt;n2</title>
+<path fill="none" stroke="#506783" stroke-width="1.5" d="M231.75,-407.99C220.11,-398.86 205.66,-387.52 193.23,-377.76"/>
+<polygon fill="#506783" stroke="#506783" stroke-width="1.5" points="194.73,-375.65 187.31,-373.11 191.53,-379.72 194.73,-375.65"/>
+</g>
+
+<g id="edge3" class="edge">
+<title>n2&#45;&gt;n4</title>
+<path fill="none" stroke="#506783" stroke-width="1.5" d="M196.35,-336.95C210.42,-329.18 227.2,-319.9 241.99,-311.73"/>
+<polygon fill="#506783" stroke="#506783" stroke-width="1.5" points="243.4,-313.91 248.63,-308.06 240.9,-309.37 243.4,-313.91"/>
+</g>
+
+<g id="edge7" class="edge">
+<title>n2&#45;&gt;n6</title>
+<path fill="none" stroke="#506783" stroke-width="1.5" d="M166.75,-336.87C169.41,-300.62 175.6,-216.01 178.68,-173.82"/>
+<polygon fill="#506783" stroke="#506783" stroke-width="1.5" points="181.28,-173.79 179.24,-166.22 176.12,-173.41 181.28,-173.79"/>
+<text text-anchor="middle" x="201.5" y="-248.4" font-family="DejaVu Sans,Arial,sans-serif" font-size="12.00" fill="#334155">new data</text>
+</g>
+
+<g id="edge4" class="edge">
+<title>n3&#45;&gt;n4</title>
+<path fill="none" stroke="#506783" stroke-width="1.5" d="M319.47,-336.78C313.29,-329.7 306.04,-321.39 299.42,-313.82"/>
+<polygon fill="#506783" stroke="#506783" stroke-width="1.5" points="301.33,-312.07 294.51,-308.19 297.43,-315.47 301.33,-312.07"/>
+</g>
+
+<g id="edge5" class="edge">
+<title>n4&#45;&gt;n5</title>
+<path fill="none" stroke="#506783" stroke-width="1.5" d="M279.05,-271.98C278.78,-262.17 278.45,-249.67 278.16,-238.79"/>
+<polygon fill="#506783" stroke="#506783" stroke-width="1.5" points="280.75,-238.54 277.96,-231.21 275.57,-238.68 280.75,-238.54"/>
+</g>
+
+<g id="edge6" class="edge">
+<title>n5&#45;&gt;n6</title>
+<path fill="none" stroke="#506783" stroke-width="1.5" d="M251.25,-194.95C239.5,-187.32 225.52,-178.24 213.1,-170.17"/>
+<polygon fill="#506783" stroke="#506783" stroke-width="1.5" points="214.39,-167.92 206.77,-166.06 211.57,-172.27 214.39,-167.92"/>
+</g>
+
+<g id="edge8" class="edge">
+<title>n6&#45;&gt;n7</title>
+<path fill="none" stroke="#506783" stroke-width="1.5" d="M180.5,-129.78C180.5,-123.26 180.5,-115.69 180.5,-108.61"/>
+<polygon fill="#506783" stroke="#506783" stroke-width="1.5" points="183.09,-108.59 180.5,-101.19 177.91,-108.59 183.09,-108.59"/>
+</g>
+
+<g id="edge9" class="edge">
+<title>n7&#45;&gt;n8</title>
+<path fill="none" stroke="#506783" stroke-width="1.5" d="M180.5,-64.78C180.5,-58.26 180.5,-50.69 180.5,-43.61"/>
+<polygon fill="#506783" stroke="#506783" stroke-width="1.5" points="183.09,-43.59 180.5,-36.19 177.91,-43.59 183.09,-43.59"/>
+</g>
+
+<g id="node1" class="node">
+<title>n0</title>
+<path fill="#eee9ff" stroke="#7651aa" stroke-width="1.6" d="M157,-445.8C157,-448.22 121.82,-450.19 78.5,-450.19 35.18,-450.19 0,-448.22 0,-445.8 0,-445.8 0,-406.32 0,-406.32 0,-403.9 35.18,-401.94 78.5,-401.94 121.82,-401.94 157,-403.9 157,-406.32 157,-406.32 157,-445.8 157,-445.8"/>
+<path fill="none" stroke="#7651aa" stroke-width="1.6" d="M157,-445.8C157,-443.38 121.82,-441.41 78.5,-441.41 35.18,-441.41 0,-443.38 0,-445.8"/>
+<text text-anchor="middle" x="78.5" y="-422.56" font-family="DejaVu Sans,Arial,sans-serif" font-size="15.00" fill="#3e2466">Customer history</text>
+</g>
+
+<g id="node2" class="node">
+<title>n1</title>
+<polygon fill="#e2effd" stroke="#3876ad" stroke-width="1.6" points="326,-444.06 181,-444.06 181,-408.06 326,-408.06 326,-444.06"/>
+<text text-anchor="middle" x="253.5" y="-422.56" font-family="DejaVu Sans,Arial,sans-serif" font-size="15.00" fill="#102f53">Service activity</text>
+</g>
+
+<g id="node3" class="node">
+<title>n2</title>
+<polygon fill="#e2effd" stroke="#3876ad" stroke-width="1.6" points="249,-373 82,-373 82,-337 249,-337 249,-373"/>
+<text text-anchor="middle" x="165.5" y="-351.5" font-family="DejaVu Sans,Arial,sans-serif" font-size="15.00" fill="#102f53">Customer features</text>
+</g>
+
+<g id="node4" class="node">
+<title>n3</title>
+<polygon fill="#e2effd" stroke="#3876ad" stroke-width="1.6" points="396,-373 273,-373 273,-337 396,-337 396,-373"/>
+<text text-anchor="middle" x="334.5" y="-351.5" font-family="DejaVu Sans,Arial,sans-serif" font-size="15.00" fill="#102f53">Churn labels</text>
+</g>
+
+<g id="node5" class="node">
+<title>n4</title>
+<polygon fill="#e2effd" stroke="#3876ad" stroke-width="1.6" points="356.5,-308 202.5,-308 202.5,-272 356.5,-272 356.5,-308"/>
+<text text-anchor="middle" x="279.5" y="-286.5" font-family="DejaVu Sans,Arial,sans-serif" font-size="15.00" fill="#102f53">Training pipeline</text>
+</g>
+
+<g id="node6" class="node">
+<title>n5</title>
+<polygon fill="#e2effd" stroke="#3876ad" stroke-width="1.6" points="351.5,-231 203.5,-231 203.5,-195 351.5,-195 351.5,-231"/>
+<text text-anchor="middle" x="277.5" y="-209.5" font-family="DejaVu Sans,Arial,sans-serif" font-size="15.00" fill="#102f53">Binary classifier</text>
+</g>
+
+<g id="node7" class="node">
+<title>n6</title>
+<polygon fill="#e2effd" stroke="#3876ad" stroke-width="1.6" points="241.5,-166 119.5,-166 119.5,-130 241.5,-130 241.5,-166"/>
+<text text-anchor="middle" x="180.5" y="-144.5" font-family="DejaVu Sans,Arial,sans-serif" font-size="15.00" fill="#102f53">Risk ranking</text>
+</g>
+
+<g id="node8" class="node">
+<title>n7</title>
+<polygon fill="#e2effd" stroke="#3876ad" stroke-width="1.6" points="252.5,-101 108.5,-101 108.5,-65 252.5,-65 252.5,-101"/>
+<text text-anchor="middle" x="180.5" y="-79.5" font-family="DejaVu Sans,Arial,sans-serif" font-size="15.00" fill="#102f53">Retention team</text>
+</g>
+
+<g id="node9" class="node">
+<title>n8</title>
+<polygon fill="#d6f5eb" stroke="#198372" stroke-width="1.6" points="262.5,-36 98.5,-36 98.5,0 262.5,0 262.5,-36"/>
+<text text-anchor="middle" x="180.5" y="-14.5" font-family="DejaVu Sans,Arial,sans-serif" font-size="15.00" fill="#13483e">Outcome tracking</text>
+</g>
+</g>
+</svg>

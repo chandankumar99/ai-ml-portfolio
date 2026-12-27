@@ -19,11 +19,30 @@ Developed offline log analysis workflows for MongoDB and Neo4j, combining databa
 
 ## Reference architecture
 
-1. Collect sanitized log exports
-2. Normalize timestamps and resource identity
-3. Correlate events in an incident window
-4. Rank evidence-supported candidate explanations
-5. Report uncertainty and missing checks
+[![Offline root cause analysis reference architecture](architecture.svg)](architecture.svg)
+
+## End-to-end workflow
+
+Keep the incident timeline separate from causal conclusions. The report records uncertainty and the checks needed to resolve it.
+
+[![Offline root cause analysis workflow and decision paths](workflow.svg)](workflow.svg)
+
+<details>
+<summary>Read the workflow as text</summary>
+
+| From | Condition | Next step |
+| --- | --- | --- |
+| Start | — | Match the host and normalize time |
+| Match the host and normalize time | — | Select incident window |
+| Select incident window | — | Correlate database and OS events |
+| Correlate database and OS events | — | Supporting evidence? |
+| Supporting evidence? | Yes | Rank plausible causes |
+| Supporting evidence? | No | Mark cause unresolved |
+| Rank plausible causes | — | List missing checks for the DBA |
+| Mark cause unresolved | — | List missing checks for the DBA |
+| List missing checks for the DBA | — | End |
+
+</details>
 
 ## How the local demo works
 

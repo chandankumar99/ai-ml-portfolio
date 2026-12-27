@@ -1,0 +1,132 @@
+<svg width="448pt" height="692pt"
+ viewBox="0.00 0.00 447.50 692.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 674)">
+<title>Mule account risk detection workflow</title>
+<polygon fill="#f8fafc" stroke="transparent" points="-18,18 -18,-674 429.5,-674 429.5,18 -18,18"/>
+
+<g id="edge1" class="edge">
+<title>n0&#45;&gt;n1</title>
+<path fill="none" stroke="#506783" stroke-width="1.5" d="M216,-599.58C216,-592.98 216,-585.86 216,-579.04"/>
+<polygon fill="#506783" stroke="#506783" stroke-width="1.5" points="218.59,-578.61 216,-571.21 213.41,-578.61 218.59,-578.61"/>
+</g>
+
+<g id="edge2" class="edge">
+<title>n1&#45;&gt;n2</title>
+<path fill="none" stroke="#506783" stroke-width="1.5" d="M216,-518.57C216,-511.88 216,-504.57 216,-497.56"/>
+<polygon fill="#506783" stroke="#506783" stroke-width="1.5" points="218.59,-497.51 216,-490.11 213.41,-497.51 218.59,-497.51"/>
+</g>
+
+<g id="edge3" class="edge">
+<title>n2&#45;&gt;n3</title>
+<path fill="none" stroke="#506783" stroke-width="1.5" d="M216,-437.77C216,-431.01 216,-423.7 216,-416.96"/>
+<polygon fill="#506783" stroke="#506783" stroke-width="1.5" points="218.59,-416.76 216,-409.36 213.41,-416.76 218.59,-416.76"/>
+</g>
+
+<g id="edge4" class="edge">
+<title>n3&#45;&gt;n4</title>
+<path fill="none" stroke="#506783" stroke-width="1.5" d="M216,-372.81C216,-366.48 216,-359.09 216,-351.84"/>
+<polygon fill="#506783" stroke="#506783" stroke-width="1.5" points="218.59,-351.48 216,-344.09 213.41,-351.49 218.59,-351.48"/>
+</g>
+
+<g id="edge5" class="edge">
+<title>n4&#45;&gt;n5</title>
+<path fill="none" stroke="#506783" stroke-width="1.5" d="M216,-291.77C216,-285.01 216,-277.7 216,-270.96"/>
+<polygon fill="#506783" stroke="#506783" stroke-width="1.5" points="218.59,-270.76 216,-263.36 213.41,-270.76 218.59,-270.76"/>
+</g>
+
+<g id="edge6" class="edge">
+<title>n5&#45;&gt;n6</title>
+<path fill="none" stroke="#506783" stroke-width="1.5" d="M216,-226.78C216,-220.26 216,-212.69 216,-205.61"/>
+<polygon fill="#506783" stroke="#506783" stroke-width="1.5" points="218.59,-205.59 216,-198.19 213.41,-205.59 218.59,-205.59"/>
+</g>
+
+<g id="edge7" class="edge">
+<title>n6&#45;&gt;n7</title>
+<path fill="none" stroke="#506783" stroke-width="1.5" d="M195.94,-165.07C179.97,-153.98 157.33,-138.26 139.03,-125.55"/>
+<polygon fill="#506783" stroke="#506783" stroke-width="1.5" points="140.05,-123.11 132.5,-121.01 137.1,-127.36 140.05,-123.11"/>
+<text text-anchor="middle" x="179" y="-138.4" font-family="DejaVu Sans,Arial,sans-serif" font-size="12.00" fill="#334155">Yes</text>
+</g>
+
+<g id="edge8" class="edge">
+<title>n6&#45;&gt;n8</title>
+<path fill="none" stroke="#506783" stroke-width="1.5" d="M236.18,-165.24C252.56,-154.07 275.94,-138.13 294.75,-125.31"/>
+<polygon fill="#506783" stroke="#506783" stroke-width="1.5" points="296.28,-127.4 300.93,-121.09 293.36,-123.12 296.28,-127.4"/>
+<text text-anchor="middle" x="285.5" y="-138.4" font-family="DejaVu Sans,Arial,sans-serif" font-size="12.00" fill="#334155">No</text>
+</g>
+
+<g id="edge9" class="edge">
+<title>n7&#45;&gt;n9</title>
+<path fill="none" stroke="#506783" stroke-width="1.5" d="M133.32,-84.88C149.28,-74.1 169.95,-60.12 186.63,-48.85"/>
+<polygon fill="#506783" stroke="#506783" stroke-width="1.5" points="188.36,-50.81 193.05,-44.52 185.46,-46.51 188.36,-50.81"/>
+</g>
+
+<g id="edge10" class="edge">
+<title>n8&#45;&gt;n9</title>
+<path fill="none" stroke="#506783" stroke-width="1.5" d="M300.21,-84.88C283.84,-74.02 262.61,-59.93 245.56,-48.62"/>
+<polygon fill="#506783" stroke="#506783" stroke-width="1.5" points="246.61,-46.21 239.01,-44.27 243.75,-50.52 246.61,-46.21"/>
+</g>
+
+<g id="node1" class="node">
+<title>n0</title>
+<ellipse fill="#115e59" stroke="#115e59" stroke-width="1.6" cx="216" cy="-628" rx="28" ry="28"/>
+<text text-anchor="middle" x="216" y="-624.5" font-family="DejaVu Sans,Arial,sans-serif" font-size="15.00" fill="white">Start</text>
+</g>
+
+<g id="node2" class="node">
+<title>n1</title>
+<polygon fill="#e2effd" stroke="#3876ad" stroke-width="1.6" points="312,-571 120,-571 120,-519 312,-519 312,-571"/>
+<text text-anchor="middle" x="216" y="-550" font-family="DejaVu Sans,Arial,sans-serif" font-size="15.00" fill="#102f53">Build labeled account</text>
+<text text-anchor="middle" x="216" y="-533" font-family="DejaVu Sans,Arial,sans-serif" font-size="15.00" fill="#102f53">features</text>
+</g>
+
+<g id="node3" class="node">
+<title>n2</title>
+<polygon fill="#e2effd" stroke="#3876ad" stroke-width="1.6" points="320,-490 112,-490 112,-438 320,-438 320,-490"/>
+<text text-anchor="middle" x="216" y="-469" font-family="DejaVu Sans,Arial,sans-serif" font-size="15.00" fill="#102f53">Separate training,</text>
+<text text-anchor="middle" x="216" y="-452" font-family="DejaVu Sans,Arial,sans-serif" font-size="15.00" fill="#102f53">validation and test data</text>
+</g>
+
+<g id="node4" class="node">
+<title>n3</title>
+<polygon fill="#e2effd" stroke="#3876ad" stroke-width="1.6" points="299.5,-409 132.5,-409 132.5,-373 299.5,-373 299.5,-409"/>
+<text text-anchor="middle" x="216" y="-387.5" font-family="DejaVu Sans,Arial,sans-serif" font-size="15.00" fill="#102f53">Train risk classifier</text>
+</g>
+
+<g id="node5" class="node">
+<title>n4</title>
+<polygon fill="#d6f5eb" stroke="#198372" stroke-width="1.6" points="319,-344 113,-344 113,-292 319,-292 319,-344"/>
+<text text-anchor="middle" x="216" y="-323" font-family="DejaVu Sans,Arial,sans-serif" font-size="15.00" fill="#13483e">Set review threshold on</text>
+<text text-anchor="middle" x="216" y="-306" font-family="DejaVu Sans,Arial,sans-serif" font-size="15.00" fill="#13483e">validation data</text>
+</g>
+
+<g id="node6" class="node">
+<title>n5</title>
+<polygon fill="#e2effd" stroke="#3876ad" stroke-width="1.6" points="321.5,-263 110.5,-263 110.5,-227 321.5,-227 321.5,-263"/>
+<text text-anchor="middle" x="216" y="-241.5" font-family="DejaVu Sans,Arial,sans-serif" font-size="15.00" fill="#102f53">Score held&#45;out accounts</text>
+</g>
+
+<g id="node7" class="node">
+<title>n6</title>
+<polygon fill="#fff1cb" stroke="#bd7a14" stroke-width="1.6" points="216,-198 105.87,-180 216,-162 326.13,-180 216,-198"/>
+<text text-anchor="middle" x="216" y="-176.5" font-family="DejaVu Sans,Arial,sans-serif" font-size="15.00" fill="#62370a">Above cutoff?</text>
+</g>
+
+<g id="node8" class="node">
+<title>n7</title>
+<polygon fill="#d6f5eb" stroke="#198372" stroke-width="1.6" points="216,-121 0,-121 0,-85 216,-85 216,-121"/>
+<text text-anchor="middle" x="108" y="-99.5" font-family="DejaVu Sans,Arial,sans-serif" font-size="15.00" fill="#13483e">Queue for analyst review</text>
+</g>
+
+<g id="node9" class="node">
+<title>n8</title>
+<polygon fill="#d6f5eb" stroke="#198372" stroke-width="1.6" points="411.5,-121 240.5,-121 240.5,-85 411.5,-85 411.5,-121"/>
+<text text-anchor="middle" x="326" y="-99.5" font-family="DejaVu Sans,Arial,sans-serif" font-size="15.00" fill="#13483e">Keep in monitoring</text>
+</g>
+
+<g id="node10" class="node">
+<title>n9</title>
+<ellipse fill="#115e59" stroke="#115e59" stroke-width="1.6" cx="216" cy="-28" rx="28" ry="28"/>
+<text text-anchor="middle" x="216" y="-24.5" font-family="DejaVu Sans,Arial,sans-serif" font-size="15.00" fill="white">End</text>
+</g>
+</g>
+</svg>

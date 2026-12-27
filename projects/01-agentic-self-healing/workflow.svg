@@ -1,0 +1,166 @@
+<svg width="619pt" height="731pt"
+ viewBox="0.00 0.00 619.08 731.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 713)">
+<title>Database self-healing workflow</title>
+<polygon fill="#f8fafc" stroke="transparent" points="-18,18 -18,-713 601.08,-713 601.08,18 -18,18"/>
+
+<g id="edge1" class="edge">
+<title>n0&#45;&gt;n1</title>
+<path fill="none" stroke="#506783" stroke-width="1.5" d="M109.08,-638.58C109.08,-631.98 109.08,-624.86 109.08,-618.04"/>
+<polygon fill="#506783" stroke="#506783" stroke-width="1.5" points="111.67,-617.61 109.08,-610.21 106.49,-617.61 111.67,-617.61"/>
+</g>
+
+<g id="edge2" class="edge">
+<title>n1&#45;&gt;n2</title>
+<path fill="none" stroke="#506783" stroke-width="1.5" d="M109.08,-557.77C109.08,-551.01 109.08,-543.7 109.08,-536.96"/>
+<polygon fill="#506783" stroke="#506783" stroke-width="1.5" points="111.67,-536.76 109.08,-529.36 106.49,-536.76 111.67,-536.76"/>
+</g>
+
+<g id="edge3" class="edge">
+<title>n2&#45;&gt;n3</title>
+<path fill="none" stroke="#506783" stroke-width="1.5" d="M101.85,-493.98C95.78,-479.03 88.08,-455.96 88.08,-435 88.08,-435 88.08,-435 88.08,-179 88.08,-154.56 107.78,-136.73 129.04,-124.61"/>
+<polygon fill="#506783" stroke="#506783" stroke-width="1.5" points="130.39,-126.82 135.67,-121.02 127.93,-122.26 130.39,-126.82"/>
+<text text-anchor="middle" x="96.58" y="-303.9" font-family="DejaVu Sans,Arial,sans-serif" font-size="12.00" fill="#334155">No</text>
+</g>
+
+<g id="edge4" class="edge">
+<title>n2&#45;&gt;n4</title>
+<path fill="none" stroke="#506783" stroke-width="1.5" d="M139.77,-497.95C172,-485.29 222.87,-465.32 258.65,-451.27"/>
+<polygon fill="#506783" stroke="#506783" stroke-width="1.5" points="259.65,-453.66 265.59,-448.54 257.76,-448.84 259.65,-453.66"/>
+<text text-anchor="middle" x="225.08" y="-469.4" font-family="DejaVu Sans,Arial,sans-serif" font-size="12.00" fill="#334155">Yes</text>
+</g>
+
+<g id="edge12" class="edge">
+<title>n3&#45;&gt;n10</title>
+<path fill="none" stroke="#506783" stroke-width="1.5" d="M218.83,-84.88C246.47,-72.35 283.59,-55.52 309.85,-43.62"/>
+<polygon fill="#506783" stroke="#506783" stroke-width="1.5" points="310.94,-45.96 316.61,-40.55 308.8,-41.25 310.94,-45.96"/>
+</g>
+
+<g id="edge5" class="edge">
+<title>n4&#45;&gt;n5</title>
+<path fill="none" stroke="#506783" stroke-width="1.5" d="M368.98,-423.08C401.87,-415.1 439.52,-400.75 465.08,-375 476.34,-363.66 482.09,-346.57 485.03,-332.49"/>
+<polygon fill="#506783" stroke="#506783" stroke-width="1.5" points="487.61,-332.78 486.39,-325.03 482.52,-331.85 487.61,-332.78"/>
+<text text-anchor="middle" x="455.58" y="-392.4" font-family="DejaVu Sans,Arial,sans-serif" font-size="12.00" fill="#334155">No</text>
+</g>
+
+<g id="edge6" class="edge">
+<title>n4&#45;&gt;n6</title>
+<path fill="none" stroke="#506783" stroke-width="1.5" d="M297.58,-415.98C296.14,-406.1 294.29,-393.49 292.68,-382.56"/>
+<polygon fill="#506783" stroke="#506783" stroke-width="1.5" points="295.2,-381.9 291.57,-374.95 290.08,-382.65 295.2,-381.9"/>
+<text text-anchor="middle" x="305.08" y="-392.4" font-family="DejaVu Sans,Arial,sans-serif" font-size="12.00" fill="#334155">Yes</text>
+</g>
+
+<g id="edge13" class="edge">
+<title>n5&#45;&gt;n10</title>
+<path fill="none" stroke="#506783" stroke-width="1.5" d="M486.5,-288.78C485.03,-271.34 483.08,-243.57 483.08,-219.5 483.08,-219.5 483.08,-219.5 483.08,-102 483.08,-54.51 419.23,-37.88 377.46,-32.08"/>
+<polygon fill="#506783" stroke="#506783" stroke-width="1.5" points="377.61,-29.49 369.94,-31.12 376.95,-34.62 377.61,-29.49"/>
+</g>
+
+<g id="edge7" class="edge">
+<title>n6&#45;&gt;n3</title>
+<path fill="none" stroke="#506783" stroke-width="1.5" d="M272.23,-340.59C256.64,-325.4 233.98,-300.78 221.08,-275 196.89,-226.66 187.02,-163.27 183.24,-128.85"/>
+<polygon fill="#506783" stroke="#506783" stroke-width="1.5" points="185.78,-128.25 182.44,-121.15 180.63,-128.78 185.78,-128.25"/>
+<text text-anchor="middle" x="209.58" y="-215.4" font-family="DejaVu Sans,Arial,sans-serif" font-size="12.00" fill="#334155">No</text>
+</g>
+
+<g id="edge8" class="edge">
+<title>n6&#45;&gt;n7</title>
+<path fill="none" stroke="#506783" stroke-width="1.5" d="M292.64,-339.38C295.97,-323.84 300.98,-300.45 304.78,-282.73"/>
+<polygon fill="#506783" stroke="#506783" stroke-width="1.5" points="307.41,-282.81 306.43,-275.04 302.35,-281.73 307.41,-282.81"/>
+<text text-anchor="middle" x="313.08" y="-303.9" font-family="DejaVu Sans,Arial,sans-serif" font-size="12.00" fill="#334155">Yes</text>
+</g>
+
+<g id="edge9" class="edge">
+<title>n7&#45;&gt;n8</title>
+<path fill="none" stroke="#506783" stroke-width="1.5" d="M313.94,-238.98C316.23,-228.87 319.17,-215.89 321.69,-204.77"/>
+<polygon fill="#506783" stroke="#506783" stroke-width="1.5" points="324.25,-205.23 323.36,-197.44 319.19,-204.08 324.25,-205.23"/>
+</g>
+
+<g id="edge10" class="edge">
+<title>n8&#45;&gt;n3</title>
+<path fill="none" stroke="#506783" stroke-width="1.5" d="M301.98,-166.11C279.75,-154.69 246.92,-137.82 221.07,-124.54"/>
+<polygon fill="#506783" stroke="#506783" stroke-width="1.5" points="222.09,-122.15 214.32,-121.08 219.72,-126.76 222.09,-122.15"/>
+<text text-anchor="middle" x="270.58" y="-138.4" font-family="DejaVu Sans,Arial,sans-serif" font-size="12.00" fill="#334155">No</text>
+</g>
+
+<g id="edge11" class="edge">
+<title>n8&#45;&gt;n9</title>
+<path fill="none" stroke="#506783" stroke-width="1.5" d="M330.41,-162.36C332.4,-152.4 334.97,-139.56 337.19,-128.47"/>
+<polygon fill="#506783" stroke="#506783" stroke-width="1.5" points="339.75,-128.88 338.66,-121.12 334.67,-127.87 339.75,-128.88"/>
+<text text-anchor="middle" x="345.08" y="-138.4" font-family="DejaVu Sans,Arial,sans-serif" font-size="12.00" fill="#334155">Yes</text>
+</g>
+
+<g id="edge14" class="edge">
+<title>n9&#45;&gt;n10</title>
+<path fill="none" stroke="#506783" stroke-width="1.5" d="M342.08,-84.7C342.08,-78.45 342.08,-71.14 342.08,-63.92"/>
+<polygon fill="#506783" stroke="#506783" stroke-width="1.5" points="344.67,-63.56 342.08,-56.16 339.49,-63.56 344.67,-63.56"/>
+</g>
+
+<g id="node1" class="node">
+<title>n0</title>
+<ellipse fill="#115e59" stroke="#115e59" stroke-width="1.6" cx="109.08" cy="-667" rx="28" ry="28"/>
+<text text-anchor="middle" x="109.08" y="-663.5" font-family="DejaVu Sans,Arial,sans-serif" font-size="15.00" fill="white">Alert</text>
+</g>
+
+<g id="node2" class="node">
+<title>n1</title>
+<polygon fill="#e2effd" stroke="#3876ad" stroke-width="1.6" points="215.08,-610 3.08,-610 3.08,-558 215.08,-558 215.08,-610"/>
+<text text-anchor="middle" x="109.08" y="-589" font-family="DejaVu Sans,Arial,sans-serif" font-size="15.00" fill="#102f53">Verify target and service</text>
+<text text-anchor="middle" x="109.08" y="-572" font-family="DejaVu Sans,Arial,sans-serif" font-size="15.00" fill="#102f53">state</text>
+</g>
+
+<g id="node3" class="node">
+<title>n2</title>
+<polygon fill="#fff1cb" stroke="#bd7a14" stroke-width="1.6" points="109.08,-529 -0.08,-511 109.08,-493 218.24,-511 109.08,-529"/>
+<text text-anchor="middle" x="109.08" y="-507.5" font-family="DejaVu Sans,Arial,sans-serif" font-size="15.00" fill="#62370a">State known?</text>
+</g>
+
+<g id="node4" class="node">
+<title>n3</title>
+<polygon fill="#ffe7e3" stroke="#bc5446" stroke-width="1.6" points="255.08,-121 107.08,-121 107.08,-85 255.08,-85 255.08,-121"/>
+<text text-anchor="middle" x="181.08" y="-99.5" font-family="DejaVu Sans,Arial,sans-serif" font-size="15.00" fill="#762b25">Escalate to DBA</text>
+</g>
+
+<g id="node5" class="node">
+<title>n4</title>
+<polygon fill="#fff1cb" stroke="#bd7a14" stroke-width="1.6" points="300.08,-452 125.24,-434 300.08,-416 474.93,-434 300.08,-452"/>
+<text text-anchor="middle" x="300.08" y="-430.5" font-family="DejaVu Sans,Arial,sans-serif" font-size="15.00" fill="#62370a">Stopped after a crash?</text>
+</g>
+
+<g id="node6" class="node">
+<title>n5</title>
+<polygon fill="#e2effd" stroke="#3876ad" stroke-width="1.6" points="583.08,-325 393.08,-325 393.08,-289 583.08,-289 583.08,-325"/>
+<text text-anchor="middle" x="488.08" y="-303.5" font-family="DejaVu Sans,Arial,sans-serif" font-size="15.00" fill="#102f53">Record evidence only</text>
+</g>
+
+<g id="node7" class="node">
+<title>n6</title>
+<polygon fill="#fff1cb" stroke="#bd7a14" stroke-width="1.6" points="289.08,-375 124.86,-357 289.08,-339 453.31,-357 289.08,-375"/>
+<text text-anchor="middle" x="289.08" y="-353.5" font-family="DejaVu Sans,Arial,sans-serif" font-size="15.00" fill="#62370a">Authorized and safe?</text>
+</g>
+
+<g id="node8" class="node">
+<title>n7</title>
+<polygon fill="#e2effd" stroke="#3876ad" stroke-width="1.6" points="387.08,-275 233.08,-275 233.08,-239 387.08,-239 387.08,-275"/>
+<text text-anchor="middle" x="310.08" y="-253.5" font-family="DejaVu Sans,Arial,sans-serif" font-size="15.00" fill="#102f53">Simulate startup</text>
+</g>
+
+<g id="node9" class="node">
+<title>n8</title>
+<polygon fill="#fff1cb" stroke="#bd7a14" stroke-width="1.6" points="327.08,-198 217.92,-180 327.08,-162 436.24,-180 327.08,-198"/>
+<text text-anchor="middle" x="327.08" y="-176.5" font-family="DejaVu Sans,Arial,sans-serif" font-size="15.00" fill="#62370a">Healthy now?</text>
+</g>
+
+<g id="node10" class="node">
+<title>n9</title>
+<polygon fill="#d6f5eb" stroke="#198372" stroke-width="1.6" points="404.58,-121 279.58,-121 279.58,-85 404.58,-85 404.58,-121"/>
+<text text-anchor="middle" x="342.08" y="-99.5" font-family="DejaVu Sans,Arial,sans-serif" font-size="15.00" fill="#13483e">Log recovery</text>
+</g>
+
+<g id="node11" class="node">
+<title>n10</title>
+<ellipse fill="#115e59" stroke="#115e59" stroke-width="1.6" cx="342.08" cy="-28" rx="28" ry="28"/>
+<text text-anchor="middle" x="342.08" y="-24.5" font-family="DejaVu Sans,Arial,sans-serif" font-size="15.00" fill="white">End</text>
+</g>
+</g>
+</svg>

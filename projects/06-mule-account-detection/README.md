@@ -19,11 +19,31 @@ Built and deployed ML models for mule account detection as part of enterprise AI
 
 ## Reference architecture
 
-1. Collect authorized transaction and account features
-2. Build training labels with governance
-3. Train risk model on historical data
-4. Score new accounts and route for human review
-5. Monitor precision-recall, drift and fairness
+[![Mule account risk detection reference architecture](architecture.svg)](architecture.svg)
+
+## End-to-end workflow
+
+The review threshold reflects analyst capacity. A risk score alone cannot establish misconduct.
+
+[![Mule account risk detection workflow and decision paths](workflow.svg)](workflow.svg)
+
+<details>
+<summary>Read the workflow as text</summary>
+
+| From | Condition | Next step |
+| --- | --- | --- |
+| Start | — | Build labeled account features |
+| Build labeled account features | — | Separate training, validation and test data |
+| Separate training, validation and test data | — | Train risk classifier |
+| Train risk classifier | — | Set review threshold on validation data |
+| Set review threshold on validation data | — | Score held-out accounts |
+| Score held-out accounts | — | Above cutoff? |
+| Above cutoff? | Yes | Queue for analyst review |
+| Above cutoff? | No | Keep in monitoring |
+| Queue for analyst review | — | End |
+| Keep in monitoring | — | End |
+
+</details>
 
 ## How the local demo works
 
