@@ -14,13 +14,30 @@ def ask(question: str, engine: str):
         return {"status": "unsupported_engine"}
     q = question.strip().lower().rstrip("?")
     intents = {"check health": "health", "is the database healthy": "health",
-               "show performance": "performance", "show active sessions": "performance"}
-    intent = intents.get(q)
-    if intent is None:
-        return {"status": "refused", "reason": "Request is outside the read-only intent allowlist."}
-    return {"status": "ok", "tool": f"{engine.lower()}.{intent}",
-            "evidence": DATA[engine.lower()][intent], "source": "synthetic mock adapter"}
+               "show performance": "performance"}
+    diagnostic = {
+        "postgresql": "how many sessions are active",
+        "mysql": "show active sessions",
+        "mongodb": "how many connections are open",
+        "redis": "how many clients are connected",
+    }
+    engine = engine.lower()
+    if engine in diagnostic:
+        intents[diagnostic[engine]] = "performance"
+    if engine == "postgresql":
+        intents["show active sessions"] = "performance"
+    if q not in intents:
+        return {"status": "refused", "reason": "No approved diagnostic for this engine and request."}
+    intent = intents[q]
+    return {"status": "ok", "tool": f"{engine}.{intent}",
+            "evidence": DATA[engine][intent], "source": "synthetic mock adapter"}
+
 
 if __name__ == "__main__":
-    for question, engine in [("check health", "postgresql"), ("show performance", "mongodb"), ("drop database", "mysql")]:
-        print(json.dumps(ask(question, engine), indent=2))
+    for engine, question in [
+        ("postgresql", "How many sessions are active?"),
+        ("mongodb", "How many connections are open?"),
+        ("redis", "How many clients are connected?"),
+        ("redis", "Drop database"),
+    ]:
+        print(question, json.dumps(ask(question, engine), indent=2))

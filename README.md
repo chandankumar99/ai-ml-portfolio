@@ -6,7 +6,17 @@ I design AI systems for database operations at Jio Platforms. Previously, I buil
 
 [All projects](#project-directory) · [Run locally](#run-locally) · [Technical blog](https://mysqlsolutionsarchitect.blogspot.com/)
 
-## Featured work
+## AnythingLLM customization
+
+### [Excel incident analytics with Qdrant](projects/02-rag-alert-intelligence/)
+
+**“How many incidents happened last year?”** I customized AnythingLLM so operations teams can upload Excel incident and alert histories, index the records in Qdrant and ask questions in plain English. The workflow routes counts to structured analytics and uses hybrid search to find similar incidents.
+
+### [AI agents for PostgreSQL, MongoDB and Redis](projects/03-agentic-dba-assistant/)
+
+I built database-specific assistants into AnythingLLM so DBAs can investigate performance through conversation. The examples show how the agents distinguish active PostgreSQL sessions, open MongoDB connections and connected Redis clients.
+
+## More featured work
 
 ### [When should an AI agent restart a database?](projects/01-agentic-self-healing/)
 
@@ -21,10 +31,6 @@ A crash alert can be stale. In the MongoDB example, the agent checks the target 
 
 [Read the decision logic](projects/01-agentic-self-healing/demo.py) · [Inspect the tests](tests/test_guardrails.py)
 
-### [Why alert analytics needs both retrieval and counting](projects/02-rag-alert-intelligence/)
-
-A search for memory pressure should return relevant messages. A count of MongoDB alerts should scan every matching record. This example routes the two questions separately and returns evidence IDs so a DBA can check the answer.
-
 ### [Forecasting demand against a seasonal baseline](projects/08-demand-forecasting/)
 
 The local experiment forecasts one month ahead using 120 months of simulated sales. On the final 22 months, mean absolute error was **3.22 units** for the linear model and **12.18 units** for the seasonal baseline. Those figures describe the synthetic run only.
@@ -36,8 +42,8 @@ The local experiment forecasts one month ahead using 120 months of simulated sal
 | Case study | Design question | Python |
 | --- | --- | --- |
 | [Self-healing for databases](projects/01-agentic-self-healing/) | When should an agent leave a service alone? | [Code](projects/01-agentic-self-healing/demo.py) |
-| [Alert search and analytics](projects/02-rag-alert-intelligence/) | When does a question need a count instead of a search? | [Code](projects/02-rag-alert-intelligence/demo.py) |
-| [DBA assistant for five engines](projects/03-agentic-dba-assistant/) | How can one assistant respect different database capabilities? | [Code](projects/03-agentic-dba-assistant/demo.py) |
+| [AnythingLLM Excel analytics](projects/02-rag-alert-intelligence/) | When does a question need a count instead of a search? | [Code](projects/02-rag-alert-intelligence/demo.py) |
+| [AnythingLLM database agents](projects/03-agentic-dba-assistant/) | How can one assistant respect different database capabilities? | [Code](projects/03-agentic-dba-assistant/demo.py) |
 | [Database anomaly detection](projects/04-database-anomaly-detection/) | Which combinations of metrics merit an investigation? | [Code](projects/04-database-anomaly-detection/demo.py) |
 | [Incident timeline and RCA](projects/05-ai-assisted-rca/) | What happened before a database went offline? | [Code](projects/05-ai-assisted-rca/demo.py) |
 

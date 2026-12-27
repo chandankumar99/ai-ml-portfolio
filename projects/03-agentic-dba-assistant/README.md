@@ -1,50 +1,41 @@
-[All projects](../../README.md) · [Python source](demo.py) · [Sample output](../../results.txt)
+[Portfolio](../../README.md) · [Python demo](demo.py) · [Results](../../results.txt)
 
-# Multi-Database Agentic DBA Assistant
+# AnythingLLM agents for PostgreSQL, MongoDB and Redis
 
-**Professional experience**  
- Jio | Design and development
+I customized AnythingLLM to help DBAs investigate database health and performance through natural-language questions. The assistant identifies the relevant database and selects a diagnostic tool that understands that engine. My broader database assistant work also covers MySQL and Cassandra.
 
-**How can one assistant respect different database capabilities?**
+## One interface, three different measurements
 
-“Check health” reads a mock adapter. A request to drop a database is refused.
+A DBA investigating connection pressure needs to know exactly what the answer measures. Active SQL sessions, open database connections and connected Redis clients describe different things.
 
-## Business challenge
+| Engine | Question | Example tool output |
+| --- | --- | --- |
+| PostgreSQL | How many sessions are active? | `active_sessions = 21` |
+| MongoDB | How many connections are open? | `connections = 38` |
+| Redis | How many clients are connected? | `connected_clients = 11` |
 
-DBAs need consistent answers across database engines without exposing unrestricted SQL or shell access to an LLM.
+These values come from synthetic adapters. The output includes the tool name and the underlying measurement so the DBA can trace each answer.
 
-## Professional contribution
+## How the agent selects a tool
 
-Designed database-aware AI assistants for MySQL, PostgreSQL, MongoDB, Redis and Cassandra to answer natural-language questions about health, performance and troubleshooting.
+```mermaid
+flowchart TD
+    A[DBA question and selected engine] --> B{Supported diagnostic?}
+    B -->|PostgreSQL| P[Session activity]
+    B -->|MongoDB| M[Connection statistics]
+    B -->|Redis| R[Connected clients]
+    B -->|Unsupported| X[Decline request]
+    P --> E[Return metric and source tool]
+    M --> E
+    R --> E
+```
 
-## Reference architecture
-
-1. DBA natural-language request
-2. Select database engine and approved diagnostic intent
-3. Execute read-only tool through adapter
-4. Normalize facts and report evidence
-5. Escalate unsupported or mutating requests
-
-## How the local demo works
-
-A mock multi-database diagnostic agent uses allowlisted read-only tools and returns synthetic status and performance metrics. Unknown or destructive requests fail closed. The demonstration uses deterministic routing as a stand-in for an LLM planner.
-
-**Tools used at work**  
- multi-database AI assistants and tool integration.
-
-**Local example**  
-Python standard library, mock adapters and an intent allowlist.
-
-From the repository root:
+## Try the read-only demo
 
 ```bash
 python projects/03-agentic-dba-assistant/demo.py
 ```
 
-Install the repository's requirements first for the projects that use scikit-learn.
+The local example uses a fixed list of questions and mock tools. It accepts a PostgreSQL session question, declines that same question for Redis, and refuses requests to drop a database. It requires no credentials and runs no SQL or shell commands.
 
-## Evaluation and operational considerations
-
-Measure intent routing, tool selection accuracy, answer grounding, permission boundaries and refusal of mutating commands.
-
-*This educational example uses synthetic data. Its metrics apply only to this demo.*
+[Review routing tests](../../tests/test_anythingllm.py) · [Explore alert-triggered recovery](../01-agentic-self-healing/) · [Explore Excel analytics](../02-rag-alert-intelligence/)

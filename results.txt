@@ -80,12 +80,20 @@
 }
 
 === 02-rag-alert-intelligence ===
+How many incidents happened last year? {
+  "route": "structured",
+  "calendar_year": 2025,
+  "count": 3,
+  "evidence": [
+    "I101",
+    "I102",
+    "I103"
+  ]
+}
 How many MongoDB alerts? {
   "route": "structured",
+  "calendar_year": null,
   "count": 3,
-  "by_engine": {
-    "mongodb": 3
-  },
   "evidence": [
     "A001",
     "A003",
@@ -96,36 +104,30 @@ MongoDB service memory pressure {
   "route": "retrieval",
   "evidence": [
     {
-      "id": "A001",
-      "message": "MongoDB service stopped after memory pressure"
+      "id": "I101",
+      "message": "Service stopped after memory pressure"
+    },
+    {
+      "id": "I100",
+      "message": "Memory pressure"
     },
     {
       "id": "A005",
-      "message": "Redis memory usage high"
-    },
-    {
-      "id": "A003",
-      "message": "MongoDB high connections near limit"
+      "message": "Memory pressure"
     }
-  ],
-  "note": "Review retrieved evidence; no LLM generation or unsupported inference."
-}
-satellite navigation {
-  "route": "retrieval",
-  "evidence": [],
-  "note": "No matching evidence."
+  ]
 }
 
 === 03-agentic-dba-assistant ===
-{
+How many sessions are active? {
   "status": "ok",
-  "tool": "postgresql.health",
+  "tool": "postgresql.performance",
   "evidence": {
-    "status": "up"
+    "active_sessions": 21
   },
   "source": "synthetic mock adapter"
 }
-{
+How many connections are open? {
   "status": "ok",
   "tool": "mongodb.performance",
   "evidence": {
@@ -133,9 +135,17 @@ satellite navigation {
   },
   "source": "synthetic mock adapter"
 }
-{
+How many clients are connected? {
+  "status": "ok",
+  "tool": "redis.performance",
+  "evidence": {
+    "connected_clients": 11
+  },
+  "source": "synthetic mock adapter"
+}
+Drop database {
   "status": "refused",
-  "reason": "Request is outside the read-only intent allowlist."
+  "reason": "No approved diagnostic for this engine and request."
 }
 
 === 04-database-anomaly-detection ===

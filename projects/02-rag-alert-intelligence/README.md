@@ -1,50 +1,50 @@
-[All projects](../../README.md) · [Python source](demo.py) · [Sample output](../../results.txt)
+[Portfolio](../../README.md) · [Python demo](demo.py) · [Results](../../results.txt)
 
-# RAG & GenAI Alert Intelligence
+# AnythingLLM customization for Excel incident and alert analytics
 
-**Professional experience**  
- Jio | Architecture and customization
+**“How many incidents happened last year?”**
 
-**When does a question need a count instead of a search?**
+I customized AnythingLLM so operations teams can upload an Excel workbook containing incidents and alerts, then ask questions about its contents in plain English. I integrated Qdrant for vector retrieval and added routing between structured analytics and hybrid search.
 
-“How many MongoDB alerts?” returns three exact records. A question about memory pressure retrieves relevant messages.
+## What I built
 
-## Business challenge
+- **Excel ingestion.** Bring incident and alert records into the same workspace and retain the fields needed for analysis.
+- **Qdrant indexing.** Store embeddings with associated record metadata so a search can return the underlying incident or alert.
+- **Question routing.** Use structured aggregation for counts over the matching records. Use semantic and keyword retrieval for questions about symptoms and similar events.
 
-Alert histories contain unstructured messages and structured numerical fields. An LLM-only answer may hallucinate counts or miss relevant context.
+```mermaid
+flowchart TD
+    A[Excel incidents and alerts] --> B[AnythingLLM ingestion]
+    B --> C[Qdrant vectors and record metadata]
+    D[User question] --> E{Question type}
+    E -->|How many?| F[Filter records and count distinct IDs]
+    E -->|What happened?| G[Hybrid search]
+    C --> F
+    C --> G
+    F --> H[Answer with supporting records]
+    G --> H
+```
 
-## Professional contribution
+## Why the distinction matters
 
-Customized AnythingLLM for natural-language exploration of uploaded Excel alerts, using document ingestion, Qdrant/vector retrieval, semantic and keyword search, and query routing between knowledge retrieval and structured analytics.
+A similarity search might return the three most relevant records even if hundreds match. To answer a count question, the system needs to consider the entire requested period. The example below counts each incident ID once, even when several rows describe the same incident.
 
-## Reference architecture
+| Question | Result from synthetic workbook |
+| --- | --- |
+| How many incidents happened last year? | **3** distinct incidents in 2025, IDs I101, I102 and I103 |
+| How many alerts happened last year? | **5** alerts in 2025 |
+| How many MongoDB alerts? | **3** across all dates |
+| MongoDB service memory pressure | Ranked messages and source IDs |
 
-1. Upload sanitized alert records
-2. Normalize metadata and document chunks
-3. Route aggregate questions to structured computation
-4. Retrieve relevant alert evidence for investigation
-5. Return a grounded answer with evidence IDs
-
-## How the local demo works
-
-A synthetic alert dataset, TF-IDF similarity retrieval and exact aggregate routing. Optional LLM generation could be connected only after retrieval. The demo returns counts and source records directly.
-
-**Tools used at work**  
- AnythingLLM, Qdrant, embeddings, hybrid retrieval.
-
-**Local example**  
-Python, scikit-learn TF-IDF, deterministic structured routing.
-
-From the repository root:
+## Run the example
 
 ```bash
+python -m pip install -r requirements.txt
 python projects/02-rag-alert-intelligence/demo.py
 ```
 
-Install the repository's requirements first for the projects that use scikit-learn.
+The script creates and reads an Excel workbook in memory using openpyxl. It fixes the reference date at 27 December 2026 for reproducibility. “Last year” means the previous calendar year by opening date. The tests cover January and December boundaries, duplicate IDs, mixed record types and unsupported date ranges.
 
-## Evaluation and operational considerations
+The offline example uses Python for aggregation and TF-IDF for retrieval. The professional implementation uses AnythingLLM and Qdrant. The demo requires no live services or customer data.
 
-Check exactness of counts, precision@k of retrieved evidence, citation correctness, unsupported-question handling and leakage of sensitive alert payloads.
-
-*This educational example uses synthetic data. Its metrics apply only to this demo.*
+[Explore the database agents](../03-agentic-dba-assistant/)
